@@ -1,4 +1,4 @@
-# bangumi-anime v1 max_id=735858 dump=dump-2026-12-01.210431Z.zip | 列: bgm_id, 原名, 中文名, 首播日, 本篇集数, 类型, nsfw, 前传, 续集 (逗号分隔的 bgm id), 本篇第一集 sort (空 = 1), 本篇中间的特别篇数 (空 = 0), 别名 (| 分隔). 收全部动画; 前传续集同 bgm-series-graph.tsv. 说明见 README.
+# bangumi-anime v1 max_id=737712 dump=dump-2026-12-08.210335Z.zip | 列: bgm_id, 原名, 中文名, 首播日, 本篇集数, 类型, nsfw, 前传, 续集 (逗号分隔的 bgm id), 本篇第一集 sort (空 = 1), 本篇中间的特别篇数 (空 = 0), 别名 (| 分隔). 收全部动画; 前传续集同 bgm-series-graph.tsv. 说明见 README.
 8	コードギアス 反逆のルルーシュR2	Code Geass 反叛的鲁路修R2	2008-04-06	25	TV		793				叛逆的鲁路修R2|Code Geass: Hangyaku no Lelouch R2|叛逆的勒鲁什R2|叛逆的鲁鲁修R2|Code Geass: Lelouch of the Rebellion R2|叛逆的勒路什R2
 12	ちょびっツ	人形电脑天使心	2002-04-02	24	TV					3	人型电脑天使心|Chobits
 50	機動戦士ガンダム	机动战士高达	1979-04-07	43	TV			9622			机动战士高达0079|Mobile Suit Gundam
@@ -599,7 +599,7 @@
 2531	空中ブランコ	空中秋千	2009-10-15	11	TV						Kuuchuu Buranko
 2566	11eyes	11eyes	2009-10-06	12	TV						11眼|罪与罚与赎的少女|イレブンアイズ|11eyes -罪と罰と贖いの少女-
 2567	生徒会の一存	学生会的一己之见	2009-10-02	12	TV			48289			Seitokai no Ichizon|生徒会の一存 碧陽学園生徒会議事録|碧阳学园学生会议事录|学生会的一存
-2582	Serial Experiments Lain	玲音	1998-07-06	13	TV						铃音|シリアルエクスペリメンツレイン
+2582	serial experiments lain	玲音	1998-07-06	13	TV						铃音|シリアルエクスペリメンツレイン
 2585	とある科学の超電磁砲	某科学的超电磁炮	2009-10-02	24	TV			51928			科学超电磁炮|科学的超电磁炮|Toaru Kagaku no Railgun
 2586	WHITE ALBUM-後半	白色相簿-后半	2009-10-02	13	TV		993		14		
 2603	獄・さよなら絶望先生	狱・再见绝望先生	2008-10-17	3	OVA		300	1742			Goku Sayonara Zetsubou-sensei
@@ -1348,7 +1348,7 @@
 8227	かしまし 〜ガール・ミーツ・ガール〜	女生爱女生	2006-01-11	12	TV						
 8233	はぴねす!	Happiness!	2006-10-05	12	TV						爱与魔法
 8247	3丁目のタマ うちのタマ知りませんか?	猫狗宠物街	1993-07-03	9	TV			8248			淘猫历险记
-8248	3丁目のタマ うちのタマ知りませんか? 第2期	猫狗宠物街 第2期	1994-04-03	26	TV		8247				淘猫历险记
+8248	3丁目のタマ うちのタマ知りませんか? 第2期	猫狗宠物街 第2期	1994-04-03	26	TV		8247	737022			淘猫历险记
 8249	無責任艦長タイラー	无责任舰长	1993-01-25	26	TV			38730			
 8281	てなもんやボイジャーズ	星际迷航俏女郎	1999-06-25	4	OVA						Tenamonya Voyagers|Tenamon`ya Voyagers
 8290	頭文字D	头文字D	1998-04-19	26	TV			9568			头文字D 第一部|頭文字D First Stage|Initial D First Stage|頭文字〈イニシャル〉D FIRST STAGE
@@ -1448,7 +1448,7 @@
 8998	クレヨンしんちゃん オタケベ!カスカベ野生王国	蜡笔小新：春日部野生王国	2009-04-18	1	剧场版		8997	8999			呐喊！春日部野生王国
 8999	クレヨンしんちゃん 超時空!嵐を呼ぶオラの花嫁	蜡笔小新：我的超时空新娘	2010-04-17	1	剧场版		8998	24824			蜡笔小新 超时空！呼风唤雨的我的新娘
 9001	Genius Party Beyond	天才嘉年华BEYOND	2008-10-11	5	剧场版		8181				天才嘉年华2|ジーニアス・パーティ・ビヨンド
-9002	永久家族	永久家族		53	TV						えいきゅうかぞく|Eternal Family
+9002	永久家族	永久家族	1997-04-01	53	TV						えいきゅうかぞく|Eternal Family
 9003	地下幻燈劇画・少女椿	地下幻灯剧画 少女椿	1992-05-02	1	剧场版						
 9005	ドラゴンボールZ	龙珠Z	1989-04-26	291	TV		9565	9566,132220,459435			七龙珠Z
 9266	夢のクレヨン王国	蜡笔小王国	1997-09-07	70	TV						梦幻蜡笔王国|梦之蜡笔王国
@@ -2495,7 +2495,7 @@
 25921	ゲッターロボG	盖塔机器人G	1975-05-15	39	TV		10405				
 25956	きこちゃんすまいる	酷妹当家	1996-10-05	51	TV						唔駛問阿貴|Kiko-chan Smile|小淘气smile
 25960	Tom And Jerry The Wizard Of Oz	猫和老鼠：绿野仙踪	2011-08-23	1	OVA						
-25961	Tom and Jerry	猫和老鼠（1965年电视版）	1965-09-25	161	TV			278571			Tom and Jerry (1960s packaged show)|Tom and Jerry (TV series)|Tom and Jerry CBS
+25961	Tom and Jerry	猫和老鼠（1965电视版）	1965-09-25	161	TV			278571			Tom and Jerry (1960s packaged show)|Tom and Jerry (TV series)|Tom and Jerry CBS
 26013	劇場版 TIGER & BUNNY -The Beginning-	剧场版 TIGER & BUNNY -The Beginning-	2012-09-22	1	剧场版						TIGER & BUNNY：诞生|タイガー＆バニー 劇場版|老虎和兔子：诞生|基友英雄传：诞生
 26016	ゾイドフューザーズ	机兽超世纪	2004-10-03	26	TV						融合机兽|Zoids Fuzors
 26017	ゾイド新世紀/ゼロ	机兽新世纪ZERO	2001-01-06	26	TV						ゾイド新世紀／ゼロ|ZOIDS新世紀Ø|ゾイド新世紀スラッシュゼロ|Zoids New Century/Zero|索斯机械兽Ⅲ|机兽新世纪Ø
@@ -3974,7 +3974,7 @@
 53753	魔法使いサリー	魔法使莎莉	1966-12-05	109	TV			90874			莎莉变变变|Sally, the Witch|魔女莎莉|Mahou Tsukai Sally
 53754	新・巨人の星	新巨人之星	1977-10-01	52	TV		41983	213787			
 53755	パーマン	小超人帕门	1983-04-04	50	TV		53804				Perman (1983)|パーマン (1983)|小超人帕門|超人小叮当|Paaman (1983)|SUPERKID
-53757	タイムボカンシリーズ ゼンダマン	Z超人	1979-02-03	50	TV						Zendaman
+53757	タイムボカンシリーズ ゼンダマン	Z超人	1979-02-03	52	TV						Zendaman
 53758	エイトマン	8号超人	1963-11-07	56	TV			95013			8マン|8男|8th man|原子超空人
 53759	タイムボカンシリーズ タイムパトロール隊オタスケマン	罪恶小克星	1980-02-02	53	TV						时间巡逻队
 53760	元祖天才バカボン	元祖天才傻鹏	1975-10-06	103	TV		107451	81579			
@@ -4547,7 +4547,7 @@
 65212	トラップ一家物語	崔普一家物语	1991-01-13	40	TV						仙乐飘飘处处闻|音乐之声|真善美
 65242	Kung Fu Panda: Legends of Awesomeness Season 2	功夫熊猫：非凡传奇 第二季	2012-08-06	25	TV		46131	115617			功夫熊猫：大侠传奇 第二季|功夫熊猫：盖世传奇 第二季|功夫熊猫电视版
 65264	一球さん	一球君	1978-04-10	26	TV						一球先生
-65280	一発貫太くん	棒球少年贯太	1977-09-18	50	TV						いっぱつかんたくん
+65280	一発貫太くん	棒球少年贯太	1977-09-18	53	TV						いっぱつかんたくん
 65281	男どアホウ!甲子園	傻男甲子园	1970-09-28	26	TV						大傻男！甲子园|男どアホウ甲子園
 65284	侍ジャイアンツ	魔投手	1973-10-07	46	TV						
 65286	キャプテン	青少棒扬威记	1983-01-10	26	TV			113899			队长|Chaptain
@@ -5542,7 +5542,7 @@
 79957	けっこう仮面	穴光假面	1991-08-01	4	OVA	1					Kekkô kamen
 79958	南極28号	南极28号	1996-04-21	1	OVA						nankyoku28go
 79959	エルフの若奥様	精灵娇妻	1995-07-25	2	OVA						Elven Bride
-79960	염라국	阎罗国	2000-11-18	1	OVA	1					阎魔国 アンダーワールド|The Underworld
+79960	염라국	阎罗国	2000-11-18	1	OVA	1					閻魔國 アンダーワールド|The Underworld
 79961	お天気お姉さん	天气女郎	1995-06-01	2	OVA						Otenki Onee-san
 79964	Jaja馬!カルテット	扑克四姐妹	1997-05-21	2	OVA						Wild Cardz|Jaja-uma Quartet|驯马四重奏|幻法少女Ja Ja Uma
 79965	アル・カラルの遺産	阿尔·卡拉尔的遗产	1993-02-25	1	OVA						Legacy of Aru Kararu|Al Caral no Isan
@@ -6153,7 +6153,7 @@
 90478	鉄の処女 JUN	铁之处女JUN	1992-07-21	1	OVA						鉄の処女（アイアンバージン）JUN
 90502	宇宙兄弟#0	宇宙兄弟#0	2014-08-09	1	剧场版			28533			宇宙兄弟 剧场版|宇宙兄弟#0[ナンバー・ゼロ]|Uchuu Kyoudai: Number Zero
 90512	戦姫絶唱シンフォギアGX	战姬绝唱SYMPHOGEAR GX	2015-07-03	13	TV		50811	163711			战姬绝唱SYMPHOGEAR 3期|Senki Zesshō Symphogear GX
-90537	青春アニメ全集	青春动画全集	1986-04-25	32	TV						住友生命 青春アニメ全集|Animated Classics of Japanese Literature
+90537	青春アニメ全集	青春动画全集	1986-04-25	32	TV						アニメ文学館|住友生命 青春アニメ全集|Animated Classics of Japanese Literature
 90581	ストラトスフェラの妖精		2002-11-21	3	OVA	1					淫魔の幻影|Stratosphera no Yousei|Nymphs of the Stratosphere
 90600	喜羊羊与灰太狼之懒羊羊当大厨		2013-12-20	52	TV		90601	208077			
 90601	喜羊羊与灰太狼之开心方程式		2013-07-26	60	TV		57754	90600			
@@ -6231,7 +6231,7 @@
 92299	Anime Festival Asia Special Video - feat. Inori Aizawa	蓝泽祈 亚洲动漫展特别动画	2013-11-06	1	短片						IE娘动画|Internet Explorer: The Anime
 92382	ソードアート・オンラインII	刀剑神域 第二季	2014-07-05	24	TV		23686	148099		1	Sword Art Online II
 92388	好きです鈴木くん!!	铃木同学，我爱你！	2009-12-18	2	OVA						
-92393	ベイベーばあちゃん	宝贝婆婆	2002-04-08	52	TV						
+92393	ベイベーばあちゃん	宝贝婆婆	2002-04-08	53	TV						
 92411	フェラピュア ～御手洗さん家の事情～THE ANIMATION	口唇之欲 ～御手洗先生家的事情～	2014-03-28	1	OVA	1					
 92412	クレヨンしんちゃん ガチンコ!逆襲のロボとーちゃん	蜡笔小新：决一胜负！逆袭的机器人爸爸	2014-04-19	1	剧场版		81034	122890			蜡笔小新：大对决！机器人爸爸的反击
 92413	放課後マニア倶楽部－濃いの欲しいの－ THE ANIMATION		2003-07-25	2	OVA	1					
@@ -7243,7 +7243,7 @@
 112362	Recess: School's Out	暑假历险	2001-02-16	1	剧场版						假期：放学之后
 112363	Lady and the Tramp II: Scamp's Adventure	小姐与流浪汉2：狗儿逃家记	2001-02-27	1	剧场版		64095				Lady and the Tramp 2: Scamp's Adventure
 112369	the bear & the hare	熊和野兔	2013-12-25	1							
-112371	Logorama	商标的世界	2009-11-14	1							商标总动员|商标世界2012|商标电影|Logo的世界|商标大电影
+112371	Logorama	商标的世界	2009-11-14	1	剧场版						商标总动员|商标世界2012|商标电影|Logo的世界|商标大电影
 112397	Yellow Submarine	黄色潜水艇	1968-07-17	1	剧场版						黄色潜艇|黄色的潜水艇|The Beatles' Yellow Submarine
 112398	It's Such a Beautiful Day	如此美好的一天	2013-05-03	1	剧场版						
 112400	Die Abenteuer des Prinzen Achmed	阿赫迈德王子历险记	1926-07-01	1	剧场版						阿基米德王子历险记|The Adventures of Prince Achmed
@@ -7627,7 +7627,7 @@
 115760	新大头儿子和小头爸爸		2013-11-28	52	TV			566080			新大头儿子和小头爸爸 第1季
 115761	新大头儿子和小头爸爸之秘密计划	新大头儿子和小头爸爸之秘密计划	2014-09-26	1	剧场版						
 115763	恐龙宝贝之龙神勇士Ⅱ	恐龙宝贝之龙神勇士Ⅱ	2010-01-13	52	TV		30179	115764			恐龙宝贝之龙神勇士第二季
-115764	恐龙宝贝之龙神勇士3	恐龙宝贝之龙神勇士3		52	TV		115763	544475			恐龙宝贝之龙神勇士第三季
+115764	恐龙宝贝之龙神勇士3	恐龙宝贝之龙神勇士3	2012-05-22	52	TV		115763	544475			恐龙宝贝之龙神勇士第三季
 115768	赤毛のアン グリーンゲーブルズへの道	红发少女安妮 通往绿山墙之路	2010-07-17	1	剧场版						红发少女安妮 剧场版
 115780	下ネタという概念が存在しない退屈な世界	没有黄段子存在的无聊世界	2015-07-04	12	TV						Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai|Shimoneta: A Boring World Where the Concept of Dirty Jokes Doesn`t Exist|没有下流概念的无聊世界|下セカ|没有黄段子的无聊世界|下流梗不存在的灰暗世界
 115882	マジンガーZ対デビルマン	魔神Z对恶魔人	1973-07-18	1	剧场版						
@@ -7729,7 +7729,7 @@
 117395	Bee and PuppyCat Season 1	蜂妹与狗狗猫	2013-07-11	11	WEB				0		碧与汪喵|打工蜂与小狗猫
 117424	超時空ロボMEGURU	超时空机器人MEGURU		1	OVA						
 117468	Oggy et les Cafards season 1	肥猫大战三小强 第一季	1998-09-06	78	TV			133396			Oggy and the Cockroaches|オギー＆コックローチ|肥貓鬥小強|肥貓阿吉
-117480	Pink Panther	顽皮豹		52	TV		132399				粉红豹
+117480	The Pink Panther	粉红豹（1993）	1993-09-13	52	TV						顽皮豹|The New Pink Panther Show
 117489	Mr. Bean: The Animated Series Season 1	憨豆先生动画版 第一季	2002-01-25	47	TV			261535			
 117490	Riba	猫的梦想		1	WEB						
 117545	神雕俠侶II：襄陽風雲	神雕侠侣II：襄阳风云	2004-11-13	26	TV		44679	117555	27		神雕侠侶 コンドルヒーロー 襄陽風雲|The Legend of Condor Hero:Season II
@@ -7978,7 +7978,7 @@
 125409	西游记 (2010)	2010新西游记		52	TV						Monkey, Monk, and the Monsters Go West
 125448	3Ping Lovers！☆一夫二妻の世界へようこそ♪ THE ANIMATION	3Ping Lovers！☆欢迎来到一夫二妻的世界♪ THE ANIMATION	2015-05-22	1	OVA	1					3Ping Lovers! Ippu Nisai no Sekai e Youkoso The Animation
 125449	LOVELY×CATION THE ANIMATION		2015-03-27	2	OVA	1					LOVELY x CATION The Animation
-125562	毎日かあさん	毎日妈妈	2009-04-01	52	TV						
+125562	毎日かあさん	毎日妈妈	2009-04-01	143	TV				0		
 125624	英国一家、日本を食べる	英国一家，吃在日本	2015-04-15	24	TV						Sushi and Beyond|Eikoku Ikke, Nihon o Taberu
 125807	攻殻機動隊ARISE ALTERNATIVE ARCHITECTURE	攻壳机动队ARISE ALTERNATIVE ARCHITECTURE	2015-04-05	10	TV			112770			ARISE AA|Koukaku Kidoutai Arise: Alternative Architecture|Ghost in the Shell Arise: Alternative Architecture
 125896	だんちがい	群居姐妹	2015-07-09	12	TV						有爱一家人
@@ -8408,7 +8408,7 @@
 132394	Ersatz	代用品		1	剧场版						The Substitute|Surogat
 132395	The Hole	洞		1	剧场版						
 132397	The Critic	评论家	1963-05-20	1	剧场版						
-132399	The Pink Phink	粉红豹	1964-12-18	1	剧场版			117480			粉红色的芬克
+132399	The Pink Phink	粉红豹	1964-12-18	1	剧场版						粉红色的芬克
 132400	The Dot and the Line	线恋点	1965-12-31	1	剧场版						点与线|The Dot and the Line: A Romance in Lower Mathematics
 132401	A Herb Alpert & the Tijuana Brass Double Feature	赫伯·阿尔帕特和提加纳·布拉斯双重特点		1	剧场版						
 132402	The Box	盒子		1	剧场版						
@@ -9808,7 +9808,7 @@
 161564	白想这么多	白想这么多	2015-10-29	34	WEB						White Think Too Much
 161610	ポケモンブラック2・ホワイト2 紹介SPムービー	精灵宝可梦 黑2·白2 特别宣传动画	2012-05-16	1	WEB				2		口袋妖怪 黑2·白2 特别宣传动画
 161662	アマカノ	甜蜜女友	2016-02-05	4	OVA	1					Amakano
-161673	コボちゃん	小穗	1992-10-19	52	TV						人小鬼大|淘气阿宝
+161673	コボちゃん	小穗	1992-10-19	63	TV						人小鬼大|淘气阿宝
 161674	ゴールFH	足球王	1994-04-04	39	TV						
 161675	いじわるばあさん	坏婆婆	1996-04-19	46	TV						新坏婆婆|意地悪ばあさん
 161677	YAT安心!宇宙旅行 第2期		1998-04-11	25	TV		197883				
@@ -9967,7 +9967,7 @@
 165758	銀河戦国群雄伝ライ	银河战国群雄传	1994-04-08	52	TV						Ginga sengoku gunyû den Rai|Rai: Galactic Civil War Chronicle
 165785	侍霊演武：将星乱	侍灵演武：将星乱	2016-10-04	12	TV						ソウルバスター
 165789	ドン・チャック物語	父子情深	1975-04-05	26	TV			165790			
-165790	新ドン・チャック物語	新父子情深	1976-04-07	52	TV		165789				
+165790	新ドン・チャック物語	新父子情深	1976-04-07	73	TV		165789				
 165802	A站药丸	A站药丸	2017-01-22	1	短片						medication A
 165803	登陆思密达星	登陆思密达星			WEB						
 165804	剑狮	剑狮			WEB						
@@ -10480,7 +10480,7 @@
 174628	Symphonie Diagonale	对角交响曲	1924-01-01								
 174638	夏目友人帳 伍	夏目友人帐 伍	2016-10-04	11	TV		23495	203387			夏目友人帐 五|Natsume Yuujinchou Go|Natsume's Book of Friends Season 5
 174765	想いのかけら	思念的碎片 完全版	2016-03-24	1	TV						Omoi no Kakera
-174769	パンパカパンツ WおNEW！	胖胖裤猪 W-O-NEW	2016-04-02	12	TV		208318	238403			
+174769	パンパカパンツ WおNEW！	胖胖裤猪 W-O-NEW	2016-04-02	26	TV		208318	238403			
 174998	ユーリ!!! on ICE	冰上的尤里	2016-10-05	12	TV			214208			Yuuri!!! on Ice|勇利!!! on ICE
 175028	「モンスター娘のいる日常」 ほぼ毎日○○! 生っぽい動画 ~実録! モン娘の60日~		2016-03-16	1	WEB						
 175137	ニンジャスレイヤー フロムアニメイシヨン （スペシャル・エディシヨン）	忍者杀手 特别编辑版	2016-04-02	13	TV						忍者终结者SE|忍者杀手SE|NINJA SLAYER SPECIAL EDITION
@@ -10839,7 +10839,7 @@
 187042	アルプスの少女ハイジ？ちゃらおんじ		2016-08-11		TV						
 187048	鷹の爪8 ～吉田くんのＸファイル～		2016-08-27	1	剧场版						
 187050	魔晶猎人 第三季	魔晶猎人 第三季 龙耀之战	2016-07-14	29	WEB		143662	222960			ARMORED ADVENTURE|DRACO MONSTER
-187084	猪猪侠第二部：武侠2008	猪猪侠第二部：武侠2008		40	TV		66260	208066			GG bond 武侠2008
+187084	猪猪侠Ⅱ-武侠2008	猪猪侠第二部：武侠2008	2007-07-26	40	TV		66260	208066			GG bond 武侠2008
 187097	神兽金刚	神兽金刚	2009-08-08	46	TV			570266			
 187101	果宝特攻2	果宝特攻第二部	2012-01-31	52	TV		81179	187102			
 187102	果宝特攻3		2014-03-21	52	TV		187101				果宝三国|果宝特攻第三部
@@ -10875,7 +10875,7 @@
 187688	宇宙パトロールホッパ	宇宙巡逻员霍帕	1965-02-01	44	TV						パトロール・ホッパ 宇宙っ子ジュン|Uchuu Patrol Hopper|巡逻员霍帕・宇宙之子纯
 187692	アローエンブレム グランプリの鷹	神威赛车手	1977-09-22	44	TV						Arrow Emblem - Hawk of the Grand Prix
 187700	乌龙院之活宝传奇	乌龙院之活宝传奇	2017-11-01	52	WEB			262684			
-187704	タマ＆フレンズ ～うちのタマ知りませんか？～		2016-10-01	52	TV						
+187704	タマ＆フレンズ ～うちのタマ知りませんか？～	TAMA & FRIENDS ～猫狗宠物街～	2016-10-01	52	TV						
 187710	ジャングル黒べえ	丛林黑兵卫	1973-03-02	31	TV						Jungle Kurobee
 187756	Ma vie de Courgette	西葫芦的生活	2016-05-15	1	剧场版						My Life As A Zucchini|My Life as a Courgette|我的西葫芦生活|酷瓜人生|My Life As a Courgette
 187757	La jeune fille sans mains	无手的少女	2016-12-14	1	剧场版						没有手的女孩|米洛斯的维纳斯|The Girl Without Hands
@@ -11317,7 +11317,7 @@
 198481	いつも心に太陽を!	阳光常在我心	1999-11-01	16	TV						
 198485	Forms in Nature：Understanding Our Universe	自然的形式：理解我们的宇宙									
 198493	机甲兽神			26	TV			198494			
-198494	机甲兽神2			26	TV		198493				机甲兽神第二部
+198494	机甲兽神2			26	TV		198493		27		机甲兽神第二部
 198495	机甲兽神之爆裂飞车		2016-03-14	40	TV			240269			
 198496	蝶のさいなん	蝴蝶历险记	1931-01-01	1	剧场版						Chou no Sainan|The Unlucky Butterfly
 198497	鼠の留守番	老鼠看家	1931-01-01	1	剧场版						Nezumi no Rusuban|Home Alone Mice
@@ -11578,7 +11578,7 @@
 207565	BE-BOP-HIGHSCHOOL	高校生极乐传说	1990-01-26	7	OVA						ビー・バップ・ハイスクール
 207567	僧侶と交わる色欲の夜に…	与僧侣交合的色欲之夜	2017-04-02	12	TV	1					秃驴走肾不走心|僧侣走肾不走心
 207573	月がきれい	月色真美	2017-04-06	12	TV					1	as the moon, so beautiful.|Tsukigakirei|Tsuki ga Kirei
-207587	ペンギンの問題	企鹅的问题	2008-04-05	52	TV						
+207587	ペンギンの問題	企鹅的问题	2008-04-05	100	TV			334120			
 207593	潔癖男子！青山くん	洁癖男子！青山君	2017-07-02	12	TV						Keppeki Danshi! Aoyama-kun|Clean Freak! Aoyama-kun
 207622	伝心 まもって守護月天!	传心 守护月天！	2000-06-23	8	OVA						
 207636	hand in hand		2013-02-21								
@@ -11739,7 +11739,7 @@
 209603	바스토프 레몬	幻影斗士	2001-05-03	26	TV						幻影闘士バストフレモン|BASToF Syndrome
 209625	トランスフォーマー カーロボット	变形金刚：汽车人战记	2000-04-05	39	TV		157214				变形金刚之汽车人战记|变形金刚：Car Robot|Transformers: Car Robots
 209628	ペペペペン議員		2016-10-02	13	TV						
-209630	猫のダヤン ふしぎ劇場		2016-10-01	30	TV		258329				
+209630	猫のダヤン ふしぎ劇場		2016-10-01	30	TV		258329	737711			
 209643	どちゃもん じゅにあ		2015-10-05	16	TV			208347			
 209653	おしりかじり虫 第4シリーズ	咬屁屁虫 第四季	2015-10-05	10	TV		115050				
 209662	纳米神兵	纳米神兵	2014-05-06	52	TV						ナノ・インベーダーズ|Nano Invaders
@@ -12131,7 +12131,7 @@
 215104	キン肉マン 晴れ姿!正義超人	金肉人 愉快的身影！正义超人	1985-12-21	1	剧场版						筋肉人 愉快的身影！正义超人
 215105	キン肉マン ニューヨーク危機一髪!	金肉人 纽约命悬一线！	1986-03-15	1	剧场版						筋肉人 纽约命悬一线！
 215106	キン肉マン 正義超人vs戦士超人	金肉人 正义超人vs战士超人	1986-12-20	1	剧场版						筋肉人 正义超人vs战士超人
-215118	Afternoon Class	午后课堂	2017-01-01	1							
+215118	Afternoon Class	午后课堂		1							
 215119	美丽的森林	美丽的森林	2012-01-01	1							
 215126	Sweet Cocoon	可爱的茧	2014-01-01	1							
 215140	魂インサート	灵魂注入	2017-07-07	2	OVA	1					-魂- INSERT
@@ -12401,7 +12401,7 @@
 220079	タオタオ絵本館 世界動物ばなし	小熊猫豆豆	1983-10-07	52	TV		66303				
 220080	象のいない動物園		1982-03-20	1	剧场版						
 220081	怪物くん デーモンの剣	怪物太郎 恶魔之剑	1982-03-13	1	剧场版						怪物小王子恶魔之剑
-220082	フクちゃん	得意仔	1982-11-02	52	TV						
+220082	フクちゃん	得意仔	1982-11-02	71	TV						
 220083	愛の奇跡 ドクターノーマン物語	爱的奇迹 诺曼博士的故事	1982-12-24	1	TV						
 220084	イソップ童話	伊索童话	1993-11-21	3	OVA						伊索寓言
 220088	Iron Man: Armored Adventures (Season 1)	少年钢铁侠 第一季	2009-04-24	26	TV			585405			钢铁侠：装甲冒险 第一季
@@ -13569,7 +13569,7 @@
 244878	東京喰種トーキョーグール：re 第2期	东京喰种:re 第二季	2018-10-09	12	TV		148481		13		东京食尸鬼re 第二季
 244900	群青のマグメル	拾又之国	2019-04-07	13	TV						MAGMELL OF THE SEA BLUE|Ultramarine Magmell
 244928	プリンセス・プリンシパル Crown Handler 第1章	Princess Principal Crown Handler 第1章	2021-02-11	1	剧场版		211936	244929			公主代理人 Crown Handler 第1章|公主委托人 Crown Handler 第1章|公主准则 Crown Handler 第1章
-244929	プリンセス・プリンシパル Crown Handler 第2章	Princess Principal Crown Handler 第2章	2021-09-23	1	剧场版		244928	244930			公主代理人 Crown Handler 第2章|公主委托人 Crown Handler 第2章|公主准则 Crown Handler 第2章
+244929	プリンセス・プリンシパル Crown Handler 第2章	Princess Principal Crown Handler 第2章	2021-09-23	1	剧场版		244928	244930	2		公主代理人 Crown Handler 第2章|公主委托人 Crown Handler 第2章|公主准则 Crown Handler 第2章
 244930	プリンセス・プリンシパル Crown Handler 第3章	Princess Principal Crown Handler 第3章	2023-04-07	1	剧场版		244929	244931	3		公主代理人 Crown Handler 第3章|公主委托人 Crown Handler 第3章|公主准则 Crown Handler 第3章
 244931	プリンセス・プリンシパル Crown Handler 第4章	Princess Principal Crown Handler 第4章	2025-05-23	1	剧场版		244930	244932	4		公主代理人 Crown Handler 第4章|公主委托人 Crown Handler 第4章|公主准则 Crown Handler 第4章
 244932	プリンセス・プリンシパル Crown Handler 第5章	Princess Principal Crown Handler 第5章		1	剧场版		244931	244933	5		公主代理人 Crown Handler 第5章|公主委托人 Crown Handler 第5章|公主准则 Crown Handler 第5章
@@ -14260,7 +14260,7 @@
 264321	The Hollow	空灵之境	2018-06-08	10	TV						
 264355	通常攻撃が全体攻撃で二回攻撃のお母さんは好きですか？	普通攻击是全体攻击而且能二次攻击的妈妈你喜欢吗？	2019-07-12	12	TV						普通攻击是全体二连击，这样的妈妈你喜欢吗？|你妈平砍连击带顺劈
 264356	アサシンズプライド	刺客守则	2019-10-10	12	TV						Assassins Pride
-264357	我が家のリリアナさん THE ANIMATION	我家的莉莉安娜	2019-01-31	1	OVA			293859,334324			
+264357	我が家のリリアナさん THE ANIMATION	我家的莉莉安娜	2019-01-31	1	OVA			293859			
 264358	雨色ココアside G	雨色可可 side G	2019-01-08	12	TV		219759				
 264433	痴漢した女子●生とその後、むさぼり合うようなドエロ純愛		2018-10-20	2		1					
 264588	スター☆トゥインクルプリキュア	Star☆Twinkle 光之美少女	2019-02-03	49	TV		228046	297094			星光☆闪亮 光之美少女|星Q|星闪Q娃|STAR☆TWINKLE PRECURE
@@ -14832,7 +14832,7 @@
 280541	Symphony in Slang	俚语交响曲	1951-06-16	1							
 280542	Señor Droopy	斗牛士德鲁比	1949-04-09	1			280520	280560			斗牛士杜皮
 280543	The Barber of Seville	塞维利亚的理发师	1944-04-22	1							
-280544	Magical Maestro	魔术大师	1952-02-09	1	短片						魔术指挥家
+280544	Magical Maestro	魔术大师	1952-02-09	1	短片		280558	470441			魔术指挥家
 280545	Feed the Kitty	喂小猫	1952-02-02	1							
 280546	Out Foxed	逮狐狸	1949-11-05	1			280560	653576			狐弄狗
 280547	Don't Give Up the Sheep	不要放弃羊	1953-01-03	1							
@@ -14841,7 +14841,7 @@
 280554	Варежка	红手套	1967-01-01	1							
 280555	Vau Vau	汪 汪！	1964-01-01	1							
 280556	The Jeep	魔狗吉普	1938-07-15	1							
-280558	Cock-a-Doodle Dog	狗打鸣	1951-02-10	1							喔喔打鸣的狗
+280558	Cock-a-Doodle Dog	狗打鸣	1951-02-10	1			736276	280544			喔喔打鸣的狗
 280559	The Dover Boys at Pimento University or The Rivals of Roquefort Hall	多佛兄弟	1942-09-19	1							
 280560	Wags to Riches	一夜暴富	1949-08-13	1			280542	280546			麻犬变凤凰
 280561	The Old Man of the Mountain	山中老者	1933-08-04	1							
@@ -15080,7 +15080,7 @@
 284523	タナバタノオト		2019-06-25	5	WEB						
 284524	犬王	犬王	2022-05-28	1	剧场版						平家物语：犬王|Inu-ou|INU-OH
 284546	食戟のソーマ 神ノ皿	食戟之灵  神之皿	2019-10-11	12	TV		232646	296820			食戟之灵 第四季
-284575	うちタマ?! ～うちのタマ知りませんか？～	UCHITAMA?!～猫狗宠物街～	2020-01-09	11	TV						家有圆圆？！～我家的圆圆你知道吗～|家有圆圆⁈ ～我家的圆圆你知道吗？～
+284575	うちタマ?! ～うちのタマ知りませんか？～	家有圆圆？！～我家的圆圆你知道吗～	2020-01-09	11	TV						淘气猫2020：家有圆圆？！～我家的圆圆你知道吗|UCHITAMA?!～猫狗宠物街～|家有圆圆⁈ ～我家的圆圆你知道吗？～
 284603	郑和下西洋	郑和下西洋		52	TV						
 284609	The Spooktacular New Adventures of Casper	鬼马小精灵	1996-02-24	52	TV						
 284641	凹凸世界 第三季·下		2019-11-29	18	WEB		237991	309092	21		
@@ -15267,7 +15267,7 @@
 289568	ジュラしっく！	侏罗纪！	2019-08-24	1	短片						Jurassic!
 289593	Minuscule 2 : Les Mandibules du bout du monde	昆虫总动员2-来自远方的后援军	2019-01-30	1	剧场版		95781				Minuscule 2 - Mandibles from Far Away|Minuscule 2: Les mandibules du bout du monde|小甲蟲歷險記|微观小世界2：来自远方的后援|昆虫总动员2 来自远方的后援军
 289601	世界一初恋～プロポーズ編～	世界第一初恋～求婚篇～	2020-02-21	1	剧场版		20813				
-289637	ぐるぐるタウンはなまるくん	快乐小丸日记	1999-10-03	52	TV						
+289637	ぐるぐるタウンはなまるくん	快乐小丸日记	1999-10-03	101	TV						
 289655	风花仙子外传	风花仙子外传		52	TV						The Adventures of Feng Hua Fairy
 289672	天華百剣 ～めいじ館へようこそ！～	天华百剑 ～欢迎来到铭治馆！～	2019-10-13	12	TV						
 289772	変態獣性交ち♡ぽこ～THE・ANIMATION～		2019-03-15	1		1					
@@ -15488,7 +15488,7 @@
 294426	うしろの百太郎	后的百太郎	1991-08-21	2	OVA						心霊恐怖レポート うしろの百太郎
 294479	THE IDOLM@STER CINDERELLA GIRLS 8周年特别企画 Spin-off!	偶像大师灰姑娘女孩 8周年特别企画 Spin-off!	2019-11-10	1	WEB						Spin-off!
 294623	女他	女他	2018-06-22	1	剧场版						SHe
-294627	Decorado	布景	2016-05-01	1	OVA						
+294627	Decorado	布景	2016-05-01	1	短片						
 294653	しおひガールズ ボンゴレビアンコ		2019-11-13	48	WEB						低潮少女 Vongole Bianco|Shiohi Girls Vongole Bianco
 294654	モンスター娘のお医者さん	魔物娘的医生	2020-07-12	12	TV						
 294657	妙先生	妙先生	2020-07-31	1	剧场版						Mr.Miao
@@ -16224,7 +16224,7 @@
 310613	Happy Day		2002-04-26	1	OVA	1					ソウル美人記者 愛欲インサイダー|해피데이
 310656	「進撃の巨人」〜クロニクル〜	进击的巨人 编年史	2020-07-17	1	剧场版						進撃の巨人 〜CHRONICLE〜
 310687	女武神的餐桌Ⅱ	女武神的餐桌 第二季	2020-07-17	8	WEB		283642				戦乙女の食卓 第2期|女武神的餐桌2|女武神的餐桌 第2季
-310760	がんばれ！キッカーズスペシャル ひとりぼっちのエースストライカー	加油！吉塔斯特别篇：单独一人的王牌前锋	1988-01-05	1	TV		56995				
+310760	がんばれ!キッカーズスペシャル ひとりぼっちのエースストライカー	加油！吉塔斯特别篇：单独一人的王牌前锋	1988-01-05	1	TV		56995				
 310761	おそ松くんスペシャル あっぱれ！チビ太の鬼たいじザンス		1988-12-31	1	TV						
 310817	超普通都市カシワ伝説	超普通都市柏传说	2016-02-13	10	WEB			310818			
 310818	超普通都市カシワ伝説Z	超普通都市柏传说Z	2019-07-12	10	WEB		310817	310150			
@@ -16366,7 +16366,7 @@
 312301	终钥战纪	终钥战纪			WEB						FINAL GATE SAGA
 312302	甜美的咬痕	甜美的咬痕	2022-09-01	12	WEB						
 312304	AWM极限狙击	AWM极限狙击			WEB						AWM绝地求生
-312309	雪中悍刀行	雪中悍刀行		26	WEB						FIERCE SABRE IN THE SNOW
+312309	雪中悍刀行	雪中悍刀行	2026-12-17	26	WEB						FIERCE SABRE IN THE SNOW
 312310	一人之下4 出发！碧游村		2021-09-24	12	WEB		285784	360773			一人之下 第四季
 312311	幻梦山海谣		2022-07-04	15	WEB						
 312312	消防英雄	消防英雄			WEB						
@@ -16761,7 +16761,7 @@
 317747	DRAGON QUEST ダイの大冒険	勇者斗恶龙 达尔的大冒险 剧场版	1991-07-20		剧场版						Dragon Quest: Dai no Daibouken
 317748	DRAGON QUEST ダイの大冒険 ぶちやぶれ!! 新生6大将軍		1992-07-11		剧场版						Dragon Quest: Dai no Daibouken - Buchiyabure!! Shinsei 6 Daishougun
 317749	DRAGON QUEST ダイの大冒険 起ちあがれ!! アバンの使徒		1992-03-07		剧场版						Dragon Quest: Dai no Daibouken - Tachiagare!! Avan no Shito
-317771	ハムスター倶楽部	仓鼠俱乐部	2000-10-02	52	TV						
+317771	ハムスター倶楽部	仓鼠俱乐部	2000-10-02	130	TV						
 317773	ピポパポパトルくん	警车奇恋	2000-12-04	65	TV						
 317774	修真聊天群	修真聊天群	2020-10-17	24	动态漫画						
 317777	大鬧畫室	大闹画室		1	剧场版			317890			
@@ -17396,7 +17396,7 @@
 331405	Candy Caries		2021-03-24	1	WEB						
 331445	Do It Yourself!! -どぅー・いっと・ゆあせるふ-	少女手工	2022-10-05	12	TV						自己动手!!|手工少女!!|DIY!!
 331479	Dr.STONE 龍水	石纪元 龙水	2022-07-10	1	TV		296261	363101			Dr. Stone: Ryuusui|新石纪 龙水|Dr.Stone: Ryusui|Ｄｒ．ＳＴＯＮＥ 石纪元 特别篇：龙水|ドクターストーン 龍水
-331480	明日ちゃんのセーラー服	明日同学的水手服	2022-01-08	12	TV						明日酱的水手服|Akebi's Sailor Uniform|Akebi-chan no Sailor Fuku
+331480	明日ちゃんのセーラー服	明日酱的水手服	2022-01-08	12	TV						明日同学的水手服|Akebi's Sailor Uniform|Akebi-chan no Sailor Fuku
 331489	映画 五等分の花嫁	电影 五等分的新娘	2022-05-20	1	剧场版		427233	492352			电影 五等分的花嫁|Go-toubun no Hanayome Movie|Eiga Go-Toubun no Hanayome|The Quintessential Quintuplets Movie
 331515	Trigger Chan	扳机酱	2016-08-22	1	短片						Trigger-chan|trigger chan|TRIGGER GIRLS|トリガーちゃん
 331535	takt op.Destiny	宿命回响：命运节拍	2021-10-05	12	TV						タクトオーパス
@@ -17546,7 +17546,7 @@
 334105	劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉	剧场版 魔法少女小圆〈瓦尔普吉斯的回天〉	2026-08-28	1	剧场版		44693				Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-|剧场版 魔法少女小圆〈魔女之夜的回天〉
 334106	オーガニック		2009-10-12	1	WEB						Organic
 334111	うんこさん ツイてる人にしか見えない妖精 純情派		2010-01-10	13	TV						Unko-san: Tsuiteru Hito ni Shika Mienai Yousei Junjou Ha
-334120	ペンギンの問題 Max	企鹅的问题 Max	2010-04-03	50	TV						Penguin no Mondai Max
+334120	ペンギンの問題 Max	企鹅的问题 Max	2010-04-03	50	TV		207587				Penguin no Mondai Max
 334126	それいけ! アンパンマン はしれ! わくわく アンパンマングランプリ		2010-07-10	1	剧场版						Sore Ike! Anpanman: Hashire! Wakuwaku Anpanman Grand Prix
 334129	孫悟空の火の用心	孙悟空的火的用心	2010-01-01	1	OVA						
 334190	The Hobbit	霍比特人	1977-11-27	1	TV			616567			魔戒前传
@@ -17558,7 +17558,7 @@
 334286	Story of a Beginning	源头的故事	2020-07-10	1	剧场版						故事开始时
 334313	雨宮さん		2021-03-09	3	WEB						雨宫桑|Amemiya-san
 334319	魔法使い黎明期	魔法使黎明期	2022-04-07	12	TV						The Dawn of the Witch|Mahoutsukai Reimeiki
-334324	アネットさんとリリアナさん THE ANIMATION	安妮特与莉莉安娜 THE ANIMATION	2021-07-30	1	OVA	1	264357,293859				
+334324	アネットさんとリリアナさん THE ANIMATION	安妮特与莉莉安娜 THE ANIMATION	2021-07-30	1	OVA	1	293859				
 334328	Labirynt	迷宫									Labyrinth
 334399	Jackie Chan Adventures Season 2	成龙历险记 第二季	2001-09-08	39	TV		39024	334400	14		
 334400	Jackie Chan Adventures Season 3	成龙历险记 第三季	2002-09-14	17	TV		334399	334401	53		
@@ -17665,7 +17665,7 @@
 337586	機動戦士ガンダムSEED FREEDOM	机动战士高达SEED FREEDOM	2024-01-26	1	剧场版		1861,54277,522411				Mobile Suit Gundam SEED Freedom|Kidou Senshi Gundam SEED Ignited|Kidou Senshi Gundam SEED Freedom|Gundam: Gekijou Kidou Senshi Gundam SEED|MOBILE SUIT GUNDAM SEED FREED
 337668	麒麟先生		2019-11-01	16	WEB						
 337697	Jurassic World: Camp Cretaceous (Season 3)	侏罗纪世界：露营白垩纪 第三季	2021-05-21	10	WEB			520515			侏罗纪世界：白垩冒险营 第三季
-337698	Arlo the Alligator Boy	鳄鱼男孩阿洛	2021-04-16	1	剧场版						鳄鱼少年阿洛
+337698	Arlo the Alligator Boy	鳄鱼男孩阿洛	2021-04-16	1	WEB			736353			鳄鱼少年阿洛
 337699	The Mitchells vs. The Machines	智能大反攻	2021-04-30	1	剧场版						米歇尔一家大战机器人|米家大战机器人(台)|一家人大战机械人(港)
 337732	Kaptein Sabeltann og den magiske diamant	疯狂海盗团	2019-09-27	1	剧场版						Captain Sabertooth and the Magic Diamond|Populær sjørøvar|船长的魔法钻石
 337771	Monsters at Work	工作怪兽	2021-07-07	10	WEB			441144			在上班的怪兽|怪兽在工作|怪兽上班
@@ -18532,7 +18532,7 @@
 365448	Контакт	异太空接触	1978-01-01								Contact|Kontakt|相见欢
 365450	ОХОТА (Назаров)	打猎	1979-01-01								Okhota|Hunt
 365454	生肖十二魂				WEB						
-365479	Petukh i boyarin				剧场版						
+365479	Петух и боярин				剧场版						Petukh i boyarin|The Rooster And the Boyar|Rooster and Nobleman
 365480	Бабушкин козлик				剧场版						Babushkin kozlik
 365483	Новый Аладдин				剧场版						Noviy Aladdin
 365572	弱キャラ友崎くん 2nd STAGE	弱角友崎同学 第二季	2024-01-03	13	TV		292527				弱势角色友崎君 第二季|弱势角色友崎同学 第二季|弱气角色友崎君 第二季|弱小角色友崎君 第二季|弱角友崎君 第二季|弱キャラ友崎くん 第2期|Jaku Chara Tomozaki-kun 2nd STAGE|Bottom-Tier Character Tomozaki 2nd STAGE
@@ -19171,7 +19171,7 @@
 387803	江戸前エルフ	江户前精灵	2023-04-07	12	TV					1	江户前的废柴精灵|江户前妖精|江户前的废柴妖精|Edomae Elf|Otaku Elf
 387818	5億年ボタン～菅原そうたのショートショート～	5亿年按钮～菅原壮太的超短篇～	2022-07-14	12	TV						五亿年按钮|5-Oku-Nen Button: Sugahara Sōta no Short Short
 387822	白聖女と黒牧師	白圣女与黑牧师	2023-07-12	12	TV						Shiro Seijo to Kuro Bokushi|Saint Cecilia and Pastor Lawrence|White Saint and Black Pastor
-387838	The Creature Cases	动物神探队	2022-04-12	12	WEB						
+387838	The Creature Cases	动物神探队	2022-04-12	12	WEB			736294			
 387843	四百二十連敗ガール	四百二十连败女孩	2013-01-25	1							Yonhyakunijuu Renpai Girl
 387892	Puss in Boots: The Last Wish	穿靴子的猫：最后的愿望	2022-12-21	1	剧场版		34237				穿靴子的猫2
 387921	霹雳勇士之元气勇者			52	TV		54603	387931			元气星魂2|元气星魂第二部|百变机兽3
@@ -20293,7 +20293,7 @@
 418527	艺术学院1994	艺术学院1994	2025-06-21	1	剧场版						艺术学院|Art College 1994|上大学|艺术家1994
 418548	盒中之海	盒中之海	2024-10-03	1	WEB						Sea in a Box
 418591	犬と少年	犬与少年	2023-01-31	1	WEB						The Dog&The Boy
-418599	BEYBLADE X	霸旋陀螺 极限突破	2023-10-06	142	TV					1	ベイブレードエックス|战斗陀螺 X|霸旋陀螺 X
+418599	BEYBLADE X	霸旋陀螺 极限突破	2023-10-06	143	TV					1	ベイブレードエックス|战斗陀螺 X|霸旋陀螺 X
 418614	ノラビッツミニッツ	避难兔	2006-02-25	5	剧场版						NORABBITS' MINUTES
 418790	Strike！逆风投手				WEB						
 418849	ツンデレ妹が一緒に住んでるんだけど、		2022-12-06	1		1					
@@ -20936,7 +20936,7 @@
 436941	吾輩は犬である ドン松五郎の生活		1983-02-09	1	TV						The Life Of Don Matsugoro|わがはいはいぬであるどんまつごろうのせいかつ
 437206	ぽんのみち	碰之道	2024-01-05	12	TV						Pon no Michi
 437243	Le Collège Noir	黑暗学院	2023-10-31	6	WEB			665014			Le College Noir|漆黑中学
-437387	雄起	雄起	2023-05-12	1							
+437387	雄起	雄起	2022-07-22	1	短片						
 437484	Creature Commandos	生物突击队	2024-12-05	7	WEB			530295			
 437502	おでかけ子ザメ	小鲨鱼去郊游	2023-08-01	60	WEB			494044		2	小鯊魚出門趣|小鲨鱼出门记|Odekake Kozame
 437532	ハミダシクリエイティブ	常轨脱离Creative	2024-10-03	12	TV						灵感满溢的甜蜜创想|HAMIDASHI CREATIVE
@@ -21424,7 +21424,7 @@
 449437	Star Trek: Lower Decks Season 4	星际迷航：下层舰员 第四季	2023-09-07	10	WEB		396699	512939			
 449459	放課後のブレス	帕底亚的课后时光	2023-09-06	4	WEB						Houkago no Breath|Pokémon: Paldean Winds
 449462	Pokémon Path to The Peak 頂へのきずな	宝可梦：巅峰之路	2023-08-11	4	WEB						
-449521	森の安藤 ～15周年記念アニメ～	森林的安藤 15周年纪念		1							
+449521	森の安藤 ～15周年記念アニメ～	森林的安藤 15周年纪念	2021-09-26	1	短片						
 449553	幽明志				剧场版						
 449558	Metalocalypse: Army of the Doomstar		2023-08-22	1	剧场版						
 449562	じいさんばあさん若返る	老夫老妻重返青春	2024-04-07	11	TV						爷爷奶奶返老还童|Jiisan Baasan Wakagaeru|Grandpa and Grandma Turn Young Again
@@ -21996,11 +21996,11 @@
 463595	全球迷宫			20	WEB						
 463596	钢铁之心	钢铁之心			剧场版						
 463597	一只叫薛定谔的猫	一只叫薛定谔的猫			剧场版						
-463598	洛克王国武道会		2012-07-13	8	TV						
-463599	洛克王国之光明凯旋		2013-07-11	10	TV						
-463600	洛克王国之复活传说		2014-01-24	10	TV						
+463598	洛克王国武道会		2012-07-13	8	WEB						
+463599	洛克王国之光明凯旋		2013-07-11	10	WEB						
+463600	洛克王国之复活传说		2014-01-24	10	WEB						
 463602	洛克王国大冒险之伢牙乐大显神威			10	TV						
-463603	洛克王国玄玉岛历险记			5	TV						
+463603	洛克王国玄玉岛历险记			5	WEB						
 463604	赛尔号第2季：圣者逆袭		2013-02-01	40	TV		337454	463605			
 463605	赛尔号第3季：光明的救赎		2014-05-16	30	TV		463604	463606			
 463606	赛尔号第4季：战神风云决		2015-01-16	30	TV		463605	463607			
@@ -22020,7 +22020,7 @@
 463624	激战奇轮3		2017-09-18	36	TV		205212				
 463626	数学荒岛历险记2	数学荒岛历险记2		40	TV		439095	463627			
 463627	数学荒岛历险记3	数学荒岛历险记3		40	TV		463626				
-463644	少年歌行 动画电影	少年歌行		1	剧场版						
+463644	少年歌行	少年歌行	2027-01-15	1	剧场版						少年歌行 动画电影
 463657	Unicorn Academy Season 1	独角兽骑士队 第一季	2023-11-02	9	WEB			576021			Academia Unicornio|L'école des licornes|独角兽学院
 463662	Fright Krewe		2023-10-02	10	WEB						
 463764	未熟なわたしを棄てないで。		2023-06-09	1		1					
@@ -22106,7 +22106,7 @@
 465899	Libres! Season 2	自由的她们 第二季	2023-03-07	10	WEB		335283				
 465903	The Loud House Season 5	喧闹一家亲 第五季	2020-09-11	26	TV		357466	465904			
 465904	The Loud House Season 6	喧闹一家亲 第六季	2022-03-11	26	TV		465903	465905			
-465905	The Loud House Season 7	喧闹一家亲 第七季	2023-05-17		TV		465904				
+465905	The Loud House Season 7	喧闹一家亲 第七季	2023-05-17	20	TV		465904	736243			
 465962	『アズールレーン』×『シノビマスター 閃乱カグラ NEW LINK』コラボアニメPV	『碧蓝航线』×『闪乱神乐 NEW LINK』联动动画PV	2023-11-17	1							
 465997	アプリで性処理当番にされちゃった風紀委員長。上から目線の真面目な委員長が男子の精液を受け止めるだけの存在に成り下がる		2023-10-26	1		1					
 466026	Merry Little Batman	圣诞快乐小蝙蝠侠	2023-12-08	1	WEB						
@@ -22169,7 +22169,7 @@
 467641	株式会社マジルミエ	魔法光源股份有限公司	2024-10-04	12	TV			529723			柔光魔女股份有限公司|Kabushikigaisha Magi-Lumière|Magilumiere Magical Girls Inc.
 467667	望舒客栈的团圆饭	望舒客栈的团圆饭	2023-01-20	1							
 467668	虚假之天	虚假之天	2023-01-20	1							
-467672	摩动核大作战	摩动核大作战									
+467672	摩动核大作战	摩动核大作战	2025-02-08	30	TV			737259			
 467703	神兵小将3四大世家风云变			52	TV		247807				
 467711	乐乐便利店	乐乐便利店	2026-02-04	10	WEB						
 467713	Fate/Grand Order 藤丸立香はわからない～大忘年おたのしみ会2023～	Fate/Grand Order 藤丸立香想不明白～大忘年愉快会2023～	2023-12-31	1	TV		413806	506873			
@@ -22274,14 +22274,14 @@
 470278	喵能战士	喵能战士	2023-12-22	26	TV						
 470294	妖怪学校の先生はじめました！	妖怪学校的新人教师！	2024-10-08	24	TV						Youkai Gakkou no Sensei Hajimemashita!|A Terrified Teacher at Ghoul School!|Yohaji|妖怪學校的菜鳥老師！
 470360	僕らの雨いろプロトコル【ミニアニメ】	我们的雨色协议 迷你动画	2023-10-06	13	WEB						
-470441	Rock-a-bye Bear	摇滚再见熊	1952-07-12								
+470441	Rock-a-bye Bear	摇滚再见熊	1952-07-12				280544	736272			
 470498	Donald's Penguin		1939-08-11								
 470502	the flying squirrel donald		1954-01-01								
 470599	るろうに剣心 －明治剣客浪漫譚－ 京都動乱	浪客剑心 －明治剑客浪漫谭－ 京都动乱	2024-10-03	23	TV		363102	545810	25		神劍闖江湖 －明治劍客浪漫譚－ 京都動亂|Rurouni Kenshin: Meiji Kenkaku Romantan - Kyoto Douran|Rurouni Kenshin: Kyoto Disturbance
 470660	劇場版 チェンソーマン レゼ篇	剧场版 链锯人 蕾塞篇	2025-09-19	1	剧场版		321885,580872	616930			Chainsaw Man: Reze-hen|Chainsaw Man – The Movie: Reze Arc|劇場版 鏈鋸人 蕾潔篇|剧场版 链锯人 雷赛篇|剧场版 电锯人 蕾塞篇|剧场版 电锯人 雷赛篇
 470661	テニスの王子様 A DAY OF SURVIVAL MOUNTAIN 〜恐怖の強化トレーニング〜	网球王子 A DAY OF SURVIVAL MOUNTAIN ～恐怖的强化训练～	2004-02-25	1	OVA						
 470666	テニスの王子様 THE BAND OF PRINCES FILM KICK THE FUTURE!	网球王子 THE BAND OF PRINCES FILM THE FUTURE!	2004-02-25	1	OVA						
-470667	THE ONE PIECE	航海王		7	WEB						航海王 重制版|海贼王 重制版
+470667	THE ONE PIECE	航海王	2027-02-04	7	WEB						航海王 重制版|海贼王 重制版
 470738	MFゴースト 2nd Season	极速车魂 第二季	2024-10-06	12	TV		364252	530110	13		燃油車鬥魂 第二季|MF GHOST 2nd Season|MF Ghost (2024)
 470777	百姓貴族 2nd Season	百姓贵族 第二季	2024-10-04	12	TV		406160	529694	15		百姓貴族 第2期|Hyakushou Kizoku Season 2
 470832	コードギアス 奪還のロゼ 第2幕	Code Geass 夺还的罗赛 第2幕	2024-06-07	1	剧场版		321469	470833			
@@ -22365,7 +22365,7 @@
 473414	ヤマトよ永遠に REBEL3199 第四章 水色の乙女	永远的大和号 REBEL3199 第四章 水色的少女	2025-10-10	4	剧场版		473413	473415	11		
 473415	ヤマトよ永遠に REBEL3199 第五章 白熱の銀河大戦	永远的大和号 REBEL3199 第五章 白热的银河大战	2026-02-20	4	剧场版		473414	473416	15		
 473416	ヤマトよ永遠に REBEL3199 第六章 碧い迷宮	永远的大和号 REBEL3199 第六章 碧蓝迷宫	2026-06-26	4	剧场版		473415	473417	19		
-473417	ヤマトよ永遠に REBEL3199 第七章 虹色の輪廻	永远的大和号 REBEL3199 第七章 虹色的轮回	2026-10-30	4	剧场版		473416		23		
+473417	ヤマトよ永遠に REBEL3199 第七章 虹色の輪廻	永远的大和号 REBEL3199 第七章 虹色的轮回	2026-10-30	4	剧场版		473416	736397	23		
 473439	ZAIYUKI										ザイユウキ
 473473	Linker	兽人传说	2012-05-26								
 473497	悪役令嬢転生おじさん	中年上班族转生恶役	2025-01-09	12	TV						大叔转生恶役大小姐|中年大叔轉生反派千金|Akuyaku Reijou Tensei Ojisan|From Bureaucrat to Villainess: Dad's Been Reincarnated!
@@ -22915,7 +22915,7 @@
 484805	鱼化龙	鱼化龙			剧场版						
 484807	鲛鲛	鲛鲛			剧场版						
 484809	冰雪之源	冰雪之源			剧场版						
-484835	Gabby's Dollhouse	盖比的娃娃屋	2021-01-05	10	WEB						ギャビーのドールハウス
+484835	Gabby's Dollhouse	盖比的娃娃屋	2021-01-05	10	WEB			736304			ギャビーのドールハウス
 484853	Fuji	富士	1974-01-01								
 484854	Ville Marie		2009-01-01								
 484856	930		2006-01-01								
@@ -23232,7 +23232,7 @@
 494139	Eclipse	日食	2024-04-22	1							
 494145	离月	离月	2024-05-10	1							LEAVING THE MOON
 494247	おらくる	神谕	2024-05-08	1	MV						
-494264	Free Fire Daybreak										フリーファイア デイブレイク|Garena Free Fire
+494264	Free Fire Daybreak				TV						フリーファイア デイブレイク|Garena Free Fire
 494267	黒岩メダカに私の可愛いが通じない	我的可爱对黑岩目高不管用	2025-01-06	12	TV			547036			黑岩目高不把我的可爱放在眼里|Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai|Medaka Kuroiwa Is Impervious to My Charms
 494302	きのこいぬ	蘑菇狗	2024-10-03	12	TV						Kinoko Inu|Kinokoinu Mushroom Pup
 494466	天才职业故事	天才职业故事	2022-05-13	12	WEB						
@@ -23561,7 +23561,7 @@
 501565	解救克洛格	解救克洛格	2018-12-29	1							
 501578	小小的天	小小的天	2017-06-02	1							
 501581	ピカチュウたんけんクラブ	皮卡丘的探险俱乐部	2007-08-01	1	剧场版						
-501583	掟上今日子の備忘録×〈物語〉シリーズ コラボCM		2014-10-15	1	CM						
+501583	掟上今日子の備忘録×〈物語〉シリーズ コラボCM	掟上今日子的备忘录×物语系列 联动CM	2014-10-15	1	CM						
 501586	『かくしごと』 1巻 アニメPV	『隐瞒之事』 1卷 动画PV	2016-06-17	1	PV						
 501614	ばっどがーる	不良少女	2025-07-05	12	TV						坏女孩|BadGirl|Bad Girl
 501626	WIND BREAKER Season 2	防风少年 第二季	2025-04-03	12	TV		426947		14		防风铃 第二季
@@ -23805,7 +23805,7 @@
 506549	The Animals of Farthing Wood	动物远征队	1993-01-06	39	TV						
 506550	Приключения капитана Врунгеля	船长历险记		13	TV						Adventures of Captain Vrungel
 506551	The Tick Vs. Season One	超级蜱人 第一季	1994-09-10	13				660146			
-506552	Rocko's Modern Life	洛可的摩登生活	1993-09-18	42	TV						
+506552	Rocko's Modern Life	洛可的摩登生活	1993-09-18	62	TV		737669	737663			
 506554	Space Ghost Coast to Coast	太空大侠之天上地下唯我是听	1994-04-15	52	TV						
 506555	The Critic		1994-01-26	33	TV						
 506556	Les grands mythes	古希腊神话系列	2016-10-01	40	TV						The Great Greek Myths
@@ -24099,7 +24099,7 @@
 514744	キン肉マン 完璧超人始祖編 Season 2	金肉人 完美超人始祖篇 第二季	2025-01-12	11	TV		424853	575996	12	1	筋肉人 完美超人始祖篇 第二季|Kinnikuman: Kanpeki Chоujin Shiso-hen Season 2|Kinnikuman: Perfect Origin Arc Season 2
 514779	都市古仙医		2024-10-02	220	WEB			712926			
 514888	ポケットモンスター XY 宇宙の破片	宝可梦XY：宇宙的碎片	2014-07-12	1	剧场版						
-514926	狼と香辛料 MERCHANT MEETS THE WISE WOLF 第2期	狼与香辛料 行商邂逅贤狼 第二季			TV		372010				
+514926	狼と香辛料 MERCHANT MEETS THE WISE WOLF 第2期	狼与香辛料 行商邂逅贤狼 第二季	2027-01-13	12	TV		372010				
 514928	タテマンガ「ぬのさんぽ」（オープニングムービーっぽい）連載開始記念アニメPV		2024-09-23	1	PV						
 514948	黒衣の宴		2022-08-13	1		1					
 514997	ゴリラの神から加護された令嬢は王立騎士団で可愛がられる	受到猩猩之神庇护的大小姐在皇家骑士团受到宠爱	2025-04-06	12	TV						Gorilla no Kami kara Kago sareta Reijou wa Ouritsu Kishidan de Kawaigarareru
@@ -24259,7 +24259,7 @@
 520588	『転生したらスライムだった件 魔王と竜の建国譚』3周年記念新アニメPV	关于我转生变成史莱姆这档事 魔王与龙的建国谭 3周年纪念新动画PV	2024-10-14		短片						
 520598	春猿火 #52「META」【オリジナルMV】		2024-10-16	1	MV						
 520629	维将-降伏其心		2024-10-18	52	WEB		413617				维将 第2季
-520633	リラックマ	轻松熊	2026-04-04	34	TV						輕鬆小熊|拉拉熊|Rilakkuma|リラックマ ごゆるり夢の旅|リラックマ てくてく世界旅行
+520633	リラックマ	轻松熊	2026-04-04	35	TV						輕鬆小熊|拉拉熊|Rilakkuma|リラックマ ごゆるり夢の旅|リラックマ てくてく世界旅行
 520639	The Calling		2021-05-04	5	短片						
 520642	エリスの聖杯	厄里斯的圣杯	2026-01-08	12	TV						Eris no Seihai|The Holy Grail of Eris
 520643	ブレイド&バスタード	BLADE&BASTARD			TV						
@@ -24604,7 +24604,7 @@
 529078	えぶりでいホスト	EVERYDAY HOST CLUB 男公关俱乐部的欢乐日常	2025-04-04	24	TV			611890		2	Everyday Host|每日男公关
 529107	痛いの痛いの飛んでいけ	痛痛飞走吧	2024-06-14	1	MV						
 529119	神弓传奇	神弓传奇			剧场版						隋唐英雄传 神弓传奇
-529143	コウペンちゃん	正能量企鹅	2025-04-06	86	TV						
+529143	コウペンちゃん	正能量企鹅	2025-04-06	87	TV						
 529156	ティーンエイジブルー (Teenage Blue) – Eve Music Video		2024-11-22	1	MV						
 529188	Secret Level Season 2						509042				
 529198	PROJECT OneLeaf						301233				
@@ -24877,7 +24877,7 @@
 535065	水浒1：风雪山神庙				剧场版						
 535066	牡丹亭之游园惊梦				剧场版						
 535074	碳基生物进化指南：最强蜗牛独眼篇	碳基生物进化指南：最强蜗牛独眼篇	2026-02-13	15	WEB						
-535075	武动乾坤 第六季	武动乾坤 第6季	2025-11-20	12	WEB		507613	576733			武动乾坤 第六季·宗派传承
+535075	武动乾坤 第六季	武动乾坤 第六季	2025-11-20	12	WEB		507613	576733			武动乾坤 第6季|武动乾坤 第六季·宗派传承|武动乾坤 第六季·冠军之战
 535076	全职高手·荣耀小剧场 第二季		2025-06-27	10	WEB		521428		13		
 535077	牧神记 贰	牧神记2	2025-04-20	26	WEB		456159	587256	27		牧神記貳
 535120	Spooks		1930-01-01		短片						
@@ -24895,7 +24895,7 @@
 535623	猪猪侠之功夫小英雄	猪猪侠之功夫小英雄	2025-12-26	26	TV			639428			猪猪侠之功夫小英雄1|猪猪侠之功夫小英雄壹
 535627	非人哉：限时玩家		2025-08-16	1	剧场版						Fairizest: Rally for Pally
 535628	The Bad Guys: Little Lies and Alibis	坏蛋联盟：小谎言和不在场证明	2025-01-31	1							
-535633	Long Story Shory	长话短说	2025-08-22	10	WEB						
+535633	Long Story Shory	长话短说	2025-08-22	10	WEB			736135			
 535634	安田現象劇場アニメプロジェクト第2弾	安田现象剧场动画企划第2弹		1	剧场版						
 535668	斗战天下		2025-01-21	40	WEB						
 535669	氷の城壁	冰之城墙	2026-04-02	14	TV			665390			Koori no Jouheki|The Ramparts of Ice
@@ -24978,7 +24978,7 @@
 537698	弹叮铛历险记	弹叮铛历险记	2017-09-13	26	TV						
 537722	レプリカだって、恋をする。	复制品的我也会谈恋爱。	2026-04-07	13	TV						即使是复制人，也会恋爱。|Replica datte, Koi wo Suru.|Even a Replica Can Fall in Love
 537723	ハンター×ハンター・ザ・リアル 4-D	猎人 THE REAL 4D	2022-03-04								
-537727	姫騎士様のヒモ	公主骑士的小白脸	2027-01-03	12	TV						
+537727	姫騎士様のヒモ	公主骑士的小白脸	2027-01-03	12	TV						Himekishi-sama no Himo|The Kept Man of the Princess Knight
 537738	とある暗部の少女共棲	某暗部的少女共栖	2026-10-09	12	TV						暗部共生少女|暗部少女共栖|Toaru Anbu no Item|A Certain Dark Item
 537743	とある科学の超電磁砲 第4期	某科学的超电磁炮 第四季			TV		262940				
 537745	ドラえもん 4-D アート・アドベンチャー ～のび太の絵世界物語～	哆啦A梦4D艺术大冒险～大雄的绘画世界物语～	2025-02-14	1							
@@ -25062,7 +25062,7 @@
 541306	Animation vs. League of Legends	火柴人 VS 英雄联盟	2018-12-20	1	短片						
 541328	Animation vs. YouTube	火柴人 VS 油管	2017-08-03	1	短片						
 541336	勇者パーティを追い出された器用貧乏	泛而不精的我被逐出了勇者队伍	2026-01-04	12	TV			637123			Yuusha Party wo Oidasareta Kiyoubinbou|Jack-of-All-Trades, Party of None
-541410	ジャイアントお嬢様	巨人大小姐			TV						
+541410	ジャイアントお嬢様	巨人大小姐	2027-01-11	12	TV						
 541414	淫触王デマール	淫触王德马尔	2025-05-30	1	OVA	1					
 541419	ジャン・バルジャン物語	冉阿让的故事	1979-09-15	1							悲惨世界
 541423	忍たま乱太郎 第33シリーズ	忍者乱太郎 第33季	2025-03-31	73	TV		473769	721024			
@@ -25201,7 +25201,7 @@
 545506	Ramshackle	东倒西歪	2024-04-06	1	WEB						
 545526	夜无疆年番				WEB						夜无疆
 545530	佣兵天下				WEB						
-545695	ぷちきゅあ～Precure Fairies～	小小光之美少女～Precure Fairies～	2025-04-03	86	WEB						噗叽啾儿~光之美少女的小精灵~|PetitCure~Precure Fairies~
+545695	ぷちきゅあ～Precure Fairies～	小小光之美少女～Precure Fairies～	2025-04-03	87	WEB						噗叽啾儿~光之美少女的小精灵~|PetitCure~Precure Fairies~
 545751	ハローキティといっしょ		1994-08-21	32	OVA						Together with Hello Kitty|Growing Up With Hello Kitty
 545810	るろうに剣心 －明治剣客浪漫譚－ 第三期	浪客剑心 －明治剑客浪漫谭－ 第三季			TV		470599				
 545813	Coco 2	寻梦环游记2	2029-01-01	1	剧场版		209925				
@@ -25210,7 +25210,7 @@
 545917	これ描いて死ね	画完这个再去死	2026-07-03	12	TV			707750			描绘直至生命尽头|畫完這個再去死|Kore Kaite Shine|Draw This, Then Die!|画完这个就去死
 545935	태권동자 마루치 아라치	跆拳童子Maruchi和Arachi	1977-07-27		剧场版			548036			Taegwondongja Maruchi Arachi
 545938	喜羊羊与灰太狼之狂野新宇宙	喜羊羊与灰太狼之狂野新宇宙	2025-07-04	60	TV		529532	545972			羊村守护者11之狂野新宇宙|羊守11|喜羊羊与灰太狼之飞跃新次元
-545961	Overwatch2 Hero Trailer	守望先锋2：英雄宣传片	2024-04-17	10	短片						
+545961	Overwatch2 Hero Trailer	守望先锋2：英雄宣传片	2024-04-17	11	短片						
 545965	Big Mouth Final Season	大嘴巴 最终季	2025-05-23	10	WEB		455725				
 545967	俺と悠兄！	我与悠兄！			TV						ショタおに|正太哥哥
 545972	喜羊羊与灰太狼之古古怪界有古怪	喜羊羊与灰太狼之古古怪界有古怪	2026-01-23	60	TV		545938	624691			羊村守护者12之古古怪界有古怪|羊守12
@@ -25290,7 +25290,7 @@
 547848	Thomas and Friends : The Biggest Friends of All		2022-08-08	1	剧场版						映画 きかんしゃトーマス ぼくのたいせつなともだち
 547861	What would Christmas be without Love										
 547867	Jinky Jenkins & Lucky Lou		2014-01-01								
-547868	Wings	翅膀	2019-01-01								
+547868	Wings	翅膀									
 547873	MUZIK TIGER In the Forest		2025-04-02	13	TV			568800			
 547888	Re:ゼロから始める異世界生活 4th season 喪失編	Re：从零开始的异世界生活 第四季 丧失篇	2026-04-08	11	TV		510728	633836	67		Re:Zero kara Hajimeru Isekai Seikatsu 4th Season|Re:ZERO -Starting Life in Another World- Season 4|Re Zero kara Hajimeru Isekai Seikatsu 4th Season|Re：從零開始的異世界生活 第四季 喪失篇|re0 第四季 丧失篇|re0 第四季 喪失篇
 547993	ドンキッコ	笨驴小子	1967-09-07	21	TV						钝器子|Don Quijote
@@ -25322,8 +25322,8 @@
 548818	メダリスト 第2期	金牌得主 第二季	2026-01-24	9	TV		430699	621939	14		舞冰的祈愿 第二季|Medalist Season 2
 548853	アニメとススメ。シーズン2		2025-03-22	1	CM		486101	638189			dアニメストアCM「アニメとススメ。」シーズン2
 548858	すみっコぐらし ここがおちつくんです	角落小伙伴 这里让人好安心	2025-04-04	26	TV						
-548866	Common Side Effects Season 2	常见副作用	2027-01-24				533466				
-548905	シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd Season	香格里拉边境 第三季	2027-01-10	12	TV		487684		51		香格里拉·弗陇提亚～屎作猎人向神作发起挑战～ 第三季|香格里拉边境~粪作猎人向神作游戏发起挑战~ 第三季|香格里拉・开拓异境～粪作猎手挑战神作～ 第三季
+548866	Common Side Effects Season 2	常见副作用 第二季	2027-01-24		TV		533466				
+548905	シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd Season	香格里拉边境 第三季	2027-01-10	24	TV		487684		51		香格里拉·弗陇提亚～屎作猎人向神作发起挑战～ 第三季|香格里拉边境~粪作猎人向神作游戏发起挑战~ 第三季|香格里拉・开拓异境～粪作猎手挑战神作～ 第三季
 548940	地縛少年花子くん２ 第2クール	地缚少年花子君 第二季 第2部分	2025-07-06	12	TV		464593		13		Jibaku Shounen Hanako-kun 2 Part 2|Toilet-Bound Hanako-kun Season 2 Part 2
 549038	School for Cats	猫猫学院	1961-01-01		短片						Kočičí Škola
 549047	32 декабря	12月32日	1989-01-01		短片						
@@ -25649,7 +25649,7 @@
 554720	Noblesse Oblige	贵族有责			短片						贵族义务
 554779	生徒会にも穴はある！	学生会也有洞！	2026-10-03	12	TV						NamaAnaru|There is also a hole in the student organization!|Even the Student Council Has Its Holes!|Seitokai ni mo Ana wa Aru!|脑洞学生会！
 554780	Сказка о рыбаке и рыбке	渔夫和金鱼的故事			短片						SKAZKA O RYBAKE I RYBKE
-554811	Marafon	马拉松		1	短片						
+554811	Марафон	马拉松		1	短片						The Marathon|Marafon
 554824	淫モラル・ゲームマスター THE ANIMATION	淫靡伦理・游戏达人	2025-07-25	2	OVA	1					淫荡游戏设计师
 554879	トナリノカノジョ	住在隔壁的她	2025-06-27	1	OVA	1		554880			邻家青梅
 554880	ヨゴレタカノジョ	被玷污的她	2025-06-27	1	OVA	1	554879				堕落青梅
@@ -25775,7 +25775,7 @@
 559071	Les Schtroumpfs Season 2	蓝精灵 第二季	2022-08-29	52			559070	559072			The Smurfs|蓝精灵2021
 559072	Les Schtroumpfs Season 3	蓝精灵 第三季	2024-08-25	52			559071				The Smurfs|蓝精灵2021
 559080	Dreamland	梦境世界	2026-10-17	10	WEB						ドリームランド
-559085	【少年ジャンプ＋10周年記念】読切アニメ化企画！										
+559085	ジャンプ＋SHORTS	Jump+ SHORTS			剧场版						
 559135	宇宙の蜉蝣2	宇宙的蜉蝣2	2016-01-29	1							機動戦士ガンダム 0083 新作ピクチャードラマ「宇宙の蜉蝣 2」|机动战士高达 0083 新作Picture Drama「宇宙的蜉蝣2」
 559221	帰ってきた トップをねらえ! 科学講座	归来的飞跃巅峰！科学讲座	2012-02-24	2			117808				帰ってきた科学講座
 559238	ドラゴン・ハート―霊界探訪記―	龙之心 灵界探访记	2025-05-23	1	剧场版						ドラゴン・ハート－霊界探訪記－|龍之心-靈界探訪記-
@@ -25875,7 +25875,7 @@
 561715	King of the Hill Season 14	一家之主 第14季	2025-08-04	10	WEB		126650	663444			
 561779	崩壊スターレイル04_マダムヘルタ(mind swap)		2025-05-18	1		1					
 561780	2024年SP12月 伊落マリー01		2024-12-28	1		1					
-561787	ちびゴジラの逆襲 シリーズ最新作	小哥斯拉的逆袭 系列最新作	2025-07-02	57	TV		484191		66		宝宝哥斯拉的反击 系列最新作|Chibi Godzilla no Gyakushuu 3rd Season
+561787	ちびゴジラの逆襲 シリーズ最新作	小哥斯拉的逆袭 系列最新作	2025-07-02	58	TV		484191		66		宝宝哥斯拉的反击 系列最新作|Chibi Godzilla no Gyakushuu 3rd Season
 561791	旧世新生	《重返未来：1999》二周年纪念动画：旧世新生	2025-05-31	1	短片						
 561807	アニエホン「ねえねえ あのね」		2025-01-24	1	短片						『アニエホン「ねえねえ あのね」』ディレクターズカット版|ANIMEHON“I Just Wanted to Say...”DIRECTOR'S CUT EDITION
 561841	烈火(REKKA)コンセプトムービー		2025-05-16	1							
@@ -26303,7 +26303,7 @@
 572156	고우영의 삼국지 2탄 - 관우 오관돌파편	高羽荣三国志2 关羽五关突破篇	1980-07-28		剧场版		572153				
 572158	诸葛亮之定军山		2023-09-11	10	TV						
 572229	千秋诗颂 第二季	千秋诗颂 第二季	2024-10-17	1	TV		482396				
-572435	ひらやすみ	平屋小品			TV						
+572435	ひらやすみ	平屋小品	2027-01-09	12	TV						
 572459	紫川·隐藏互动剧		2022-01-11	9	WEB						
 572547	Grossology	恶心的科学	2006-09-29	52	TV						Disgusting science
 572613	いびってこない義母と義姉	不虐待我的继母与继姐	2026-07-08	12	TV						Ibitte Konai Gibo to Gishi
@@ -26430,7 +26430,7 @@
 576676	玲珑骰		2025-08-08		WEB						
 576727	都合のいい性処理マネージャー 沙里ちゃんは今日も、される。		2025-08-07	1		1	403278				
 576731	星辰变 最终季	星辰变 最终季	2026-05-07	12	WEB		448535				星辰变 第7季|星辰变 第七季
-576733	武动乾坤 第七季	武动乾坤 第7季	2026-11-29	26	WEB		535075				
+576733	武动乾坤 第七季	武动乾坤 第七季	2026-11-29	24	WEB		535075				武动乾坤 第7季
 576780	炼气十万年特别篇 阳极天下	炼气十万年特别篇 阳极天下	2026-07-18	1	WEB						炼气十万年之阳极天下（特别篇）
 576783	狂王2	狂王 第2季	2026-10-08	14	WEB		345831				狂王 第二季
 576787	Žena, růže, skřítek, zlost										A Woman, A Rose, A Garden And Anger
@@ -26465,7 +26465,7 @@
 577206	纸嫁衣				WEB						
 577214	DNF新动画				WEB						
 577226	诡秘之主特别篇	诡秘之主特别篇	2026-06-20	3	WEB						Guimi Zhi Zhu Specials|Lord of Mysteries Specials
-577227	诡秘之主 无面人篇				WEB		345824	577228			
+577227	诡秘之主 无面人篇	诡秘之主 无面人篇			WEB		345824	577228			
 577228	诡秘之主 旅行家篇				WEB		577227	577229			诡秘之主 第三季
 577229	诡秘之主 不死者篇				WEB		577228	577230			诡秘之主 第四季
 577230	诡秘之主 红祭祀篇				WEB		577229	577231			诡秘之主 第五季
@@ -26937,7 +26937,7 @@
 589949	たあ坊のガンバル宣言	大口仔的加油宣言	1989-07-26	1	OVA			589944			
 590003	新宿シンちゃん よいこの交通安全		2009-08-25	1	WEB		590016				
 590016	新宿シンちゃんパトロール わるい大人に気をつけて		2008-08-26	1	WEB			590003			
-590141	The New Simpsons Movie		2027-09-03	1	剧场版		52781				The Simpsons Movie 2|辛普森一家2
+590141	The Simpsons vs. The Future: The Movie		2027-09-03	1	剧场版		52781				The Simpsons Movie 2|辛普森一家2
 590144	はいすくーる仁義		1992-02-10	1	OVA						High School Jingi Edit
 590353	マリッジトキシン	婚姻剧毒	2026-04-07	13	TV			664921			婚姻毒素|Marriagetoxin|Marriage Toxin
 590392	茉莉花官吏伝	茉莉花官吏传			TV						
@@ -27005,7 +27005,7 @@
 592911	どこでもマキバオー ～ワールドツアー～		2025-10-08	24	WEB		528170				
 592949	Bat-Fam				WEB						Bat-Family
 592994	たばこはダサい			1	短片						Tobacco wa Dasai
-593000	インプる君の存在しないお仕事		2025-09-01	26	WEB						
+593000	インプる君の存在しないお仕事		2025-09-01	27	WEB						
 593017	健康な未来を決めるのは、あなた	决定健康未来的是你	2017-04-21	1	短片						
 593059	教えて！カワウソ博士～お酒はどうしていけないの？			1	短片						
 593132	Bob's Burgers Season 15	开心汉堡店 第15季	2024-09-29	22	TV		439028	593133			
@@ -27265,7 +27265,7 @@
 606969	旋风速度	旋风速度		52	TV						
 607035	境界のメロディ	境界的Melody			TV						
 607038	DEATH STRANDING ISOLATIONS（Working Title）				WEB						
-607043	小3アシベ QQゴマちゃん	小3阿贝 QQ小芝麻	2026-04-12	34	TV		279470				
+607043	小3アシベ QQゴマちゃん	小3阿贝 QQ小芝麻	2026-04-12	35	TV		279470				
 607133	Heneral Tuna	金枪鱼将军	2021-10-15	7							
 607154	当我想要了解你时				短片						
 607158	马高正传		2022-06-08		短片						
@@ -27345,7 +27345,7 @@
 611042	まだ見ぬ明日		2025-11-25	1							
 611045	Ghost Stay				短片						
 611046	The Canterbury Tales	坎特伯雷故事集	1998-12-21	3	TV						动画史诗：坎特伯雷故事集
-611072	ガールクラッシュ	GIRL CRUSH追寻星光的少女们			TV						
+611072	ガールクラッシュ	GIRL CRUSH 追寻星光的少女们			TV						
 611074	شعب أبطال | #اليوم_الوطني_السعودي_95	Saudi Arabia National Day #95 Animation	2025-09-19	1	短片		513395	702421			
 611077	名探偵プリキュア！	名侦探光之美少女！	2026-02-01	51	TV		526104	734326			めいたんてい プリキュア！|Star Detective Precure!|たんプリ|探Q|侦探Q娃
 611089	プリズム輪舞曲	棱镜恋曲	2026-01-15	20	WEB						Prism Rondo|Love Through  A Prism
@@ -27542,7 +27542,7 @@
 616933	老夫子水虎傳	老夫子水虎传	1982-07-10		剧场版		616931	616937			Older Master Q 2
 616937	山.T.老夫子	山.T.老夫子	1983-08-04		剧场版		616933				Older Master Q 3|山T老夫子
 616981	ゼッツあにめ ドリームアルバイターばく	ZZZ动画 DreamArbeiter莫	2025-12-28	5	WEB						
-617004	CHOPPER’s		2026-01-05	12	TV						チョッパーズ
+617004	CHOPPER’s		2026-01-05	12	TV			736883			チョッパーズ
 617021	Dornröschen	睡美人									
 617022	Lykantropia				短片						
 617023	I'm Here				短片						
@@ -27556,9 +27556,9 @@
 617033	Orogenesis				短片						
 617034	The Wizard's Apprentice	魔法师的学徒									
 617035	*Corpus Callosum	胼胝体									
-617036	Ventriloquist Cat	腹语猫	1950-05-27		短片						
+617036	Ventriloquist Cat	腹语猫	1950-05-27		短片		667196	736276			
 617123	乙女怪獣キャラメリゼ	少女怪兽焦糖味	2026-07-02	12	TV						少女怪兽焦糖恋心|少女怪獸焦糖戀心|Kaiju Girl Caramelise|Otome Kaijuu Caraméliser
-617197	mofusand		2026-01-07	47							
+617197	mofusand		2026-01-07	48							
 617237	Küzdök	战斗	1977-05-27		短片						
 617238	ファントム・アルケミア ～シルヴィアのドキドキ搾精都市計画～	魅影炼金 ~西尔维娅的心跳都市计划~	2026-03-27	2	OVA	1					Phantom Alchemy ~Silvia's Dynamic Urban Planning~
 617239	night vision	夜视	2015-03-14		短片						
@@ -27762,7 +27762,7 @@
 621953	Regal Academy Season 2	皇家学院 第二季	2017-11-05	26			553627				皇家趣学院 第二季
 621991	お姉ちゃんごっこ	扮演姐姐	2026-01-31	3	WEB						
 622043	キキとララのママってすてき！		1995-06-27	1	OVA						Kiki to Lala no Mamatte Suteki!
-622045	同居している剣聖の女師匠が可愛すぎて毎日幸せです	与可爱剑圣女师傅的幸福同居生活			TV						
+622045	同居している剣聖の女師匠が可愛すぎて毎日幸せです	与可爱剑圣女师傅的幸福同居生活	2027-01-03		TV						
 622051	OK	OK			短片						
 622056	キキとララのパパとママにあいたい		1994-04-21	1							Kiki to Lala no Papa to Mama ni Aitai
 622060	ぜんたい的にセンセーション		2013-12-28	1	OVA						
@@ -27782,7 +27782,7 @@
 622322	pippi Longstocking Season 1	长袜子皮皮 第一季	1997-10-17	13	TV		622326	622325			
 622325	pippi Longstocking Season 2	长袜子皮皮 第二季	1998-08-15	13	TV		622322		14		
 622326	Pippi Longstocking	长袜子皮皮	1997-08-22	1	剧场版			622322			
-622338	The Shyness of Trees	树的羞怯			短片						
+622338	The Shyness of Trees	树的羞怯		1	短片						
 622354	One Last Wish - DADA GAUGUIN		2025-07-12		短片						
 622399	Технолайк	科技发烧友	2025-12-09	12	WEB						Technolike|点赞狂潮
 622407	Sinbad (1992)	辛巴达	1992-05-18	1	OVA						
@@ -27797,7 +27797,7 @@
 622559	BCA Anime		2025-10-25	1	短片						
 622565	阿贵槌你喔	阿贵槌你喔	2002-02-14		剧场版						A-Kuei and his magic hammer
 622633	ワールド イズ ダンシング	THE WORLD IS DANCING 世界在起舞	2026-07-02	13	TV						世界舞动|The World Is Dancing|世界在起舞|世界在跳舞
-622634	おねがいアイプリ	拜托了偶像公主	2026-04-05	50	TV		524365				Onegai Aipri
+622634	おねがいアイプリ	拜托了偶像公主	2026-04-05	50	TV		524365	736752			Onegai Aipri
 622641	МИЛЛИОНЕР										
 622665	Пигмалион										Pigmalions|Pigmalion
 622666	Poppa										
@@ -27848,9 +27848,9 @@
 624691	喜羊羊与灰太狼之破界山海诀	喜羊羊与灰太狼之破界山海诀	2026-07-10	60	TV		545972	624692			羊守13|羊村守护者13之破界山海诀
 624692	喜羊羊与灰太狼之风卷围城			52	TV		529532,624691				喜羊羊与灰太狼之奇侠大营救之风卷围城|羊村守护者14|奇侠大营救2
 624695	喜羊羊与灰太狼之古古怪界有古怪番外篇	喜羊羊与灰太狼之古古怪界有古怪番外篇	2026-02-10	3	WEB						
-624712	Disventure Camp	低危营地生存秀		13	WEB						
-624713	Disventure Camp 2	低危营地生存秀 第二季	2025-11-15	13	WEB						
-624714	Disventure Camp 3: All-stars	低危营地生存秀 第三季 全明星	2024-01-19	21	WEB						
+624712	Disventure Camp	低危营地生存秀		13	WEB			624713			
+624713	Disventure Camp 2	低危营地生存秀 第二季	2025-11-15	13	WEB		624712	624714			
+624714	Disventure Camp 3: All-stars	低危营地生存秀 第三季 全明星	2024-01-19	21	WEB		624713	624868			
 624810	英歌				剧场版						
 624811	Nine Lives Left				剧场版						
 624812	外婆，我的耳朵里有条鱼				剧场版						
@@ -27866,20 +27866,20 @@
 624828	绿绿特工队				剧场版						
 624831	妈祖·沧海印				剧场版						
 624832	小萝卜头				剧场版						
-624836	新幹線変形ロボ シンカリオン 特別ダイヤ版		2026-04-05	34	TV			286670,325638			
+624836	新幹線変形ロボ シンカリオン 特別ダイヤ版		2026-04-05	36	TV			286670,325638			
 624844	2026卡酷动画春晚		2026-02-15	1			624845				
 624845	卡酷2025春节动画大联欢		2025-01-27	1	TV			624844			熊猫传说
 624848	海馬成長痛 × Mass Destruction -Reload- マッシュアップMV		2026-02-01	1	MV						
 624866	Winx Club Season 6	魔法俏佳人 第六季	2014-01-06	26	TV		624466	625012			Winx Club: Bloomix
-624868	Disventure Camp 4: Carnival of Chaos	低危营地生存秀 第四季	2024-12-01	26	WEB						
-624869	Disventure Camp 5: Fans vs Favorites	低危营地生存秀 第五季	2026-01-17	26	WEB						
+624868	Disventure Camp 4: Carnival of Chaos	低危营地生存秀 第四季	2024-12-01	26	WEB		624714	624869			
+624869	Disventure Camp 5: Fans vs Favorites	低危营地生存秀 第五季	2026-01-17	26	WEB		624868				
 624893	The Girl Who Cried Pearls	泪成珍珠的女孩			短片						
 624894	淫乱爆乳女教師 MOVIE版 リマスター・エディション	淫乱巨乳女教師 The Movie 重制版	2025-09-12	1		1					
 624903	バラ科たんぽぽ										A Dandelion, Rosaceae
 624923	どうも、好きな人に惚れ薬を依頼された魔女です。	你好，我是受心上人所托来做恋爱药的魔女。	2026-10-05	12	TV						你好，身为魔女的我，被心上人委托制作迷情药|Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.|Hello, I am a Witch and my Crush Wants me to Make a Love Potion!
 624930	Déjeuner sur l'herbe	草地上的午餐	2019-11-06		短片						
-624959	Disventure Camp: TomJake	低危营地生存秀 汤姆和杰克	2024-10-13	4	WEB						
-624965	Disventure Camp: TomJake 2	低危营地生存秀：汤姆和杰克 第二季	2025-11-20	5	WEB						
+624959	Disventure Camp: TomJake	低危营地生存秀 汤姆和杰克	2024-10-13	4	WEB			624965			
+624965	Disventure Camp: TomJake 2	低危营地生存秀：汤姆和杰克 第二季	2025-11-20	5	WEB		624959				
 625012	Winx Club Season 7	魔法俏佳人 第七季	2015-09-21	26	TV		624866	625017			
 625017	Winx Club Season 8	魔法俏佳人 第八季	2019-04-15	26	TV		625012				
 625026	Winx Club: The Magic is Back		2025-10-01	26	TV						魔法俏佳人：The Magic is Back
@@ -28303,7 +28303,7 @@
 634423	Short Films 1975: #10	涂绘的闪电			短片						Painted Lightning
 634425	SANS VOIX	无声共振									Voiceless
 634431	Tellervo		2023-12-27		短片						
-634466	ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～	游戏世界转生〈地职〉～玩家从〈New Game〉游玩【地下城就职指南】～			TV						ダン活
+634466	ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～	游戏世界转生〈地职〉～玩家从〈New Game〉游玩【地下城就职指南】～	2027-01-09	12	TV						ダン活
 634478	Cat and Dupli-cat	如影随形	1967-01-20	1	剧场版		280942	634483			
 634480	変形作品第１番				短片						Metamorphose Works No.1
 634483	O-Solar Meow	太阳系的猫叫声	1967-02-24	1	剧场版		634478	634485			
@@ -28614,7 +28614,7 @@
 637554	THE UNTRANSLATABLE FOREST										
 637559	Regular Show: The Lost Tapes		2026-05-11	19			192791				
 637584	マツケンアニメ〜これ成敗してもいいですか？	松健动画	2026-08-29		WEB						
-637591	遮天 第四季	遮天 第四季	2026-04-08	50	WEB		577190		157		遮天 年番4
+637591	遮天 第四季	遮天 第四季	2026-04-08	52	WEB		577190		157		遮天 年番4
 637601	20,000 Leagues Under the Sea (2004)	海底两万里 (2004)	2004-12-28	1							
 637607	20,000 Leagues Under the Sea (1985)	海底两万里 (1985)	1985-12-17	1							
 637609	Fanboy and Chum Chum	小幻与冲冲	2009-10-12	52	TV						
@@ -28799,7 +28799,7 @@
 639816	Un rêve solaire	太阳之梦									A Solar Dream
 639841	Posthaste Perennial Pattern				短片						
 639872	あんた私のことを好きだったの？		2026-04-03		动态漫画						
-639938	スティール・ボール・ラン ジョジョの奇妙な冒険 2nd & 3rd STAGE	飙马野郎 JOJO的奇妙冒险 第二&第三赛段	2026-09-25	11	WEB		551918		2		JoJo's Bizarre Adventure Part 7: Steel Ball Run 2nd-3rd STAGE|JoJo no Kimyou na Bouken: Steel Ball Run - 2nd - 3rd STAGE|STEEL BALL RUN JoJo's Bizarre Adventure 2nd & 3rd STAGE|飙马野郎 JOJO的奇妙冒险 第2、3阶段|SBR
+639938	スティール・ボール・ラン ジョジョの奇妙な冒険 2nd & 3rd STAGE	飙马野郎 JOJO的奇妙冒险 第二&第三赛段	2026-09-25	11	WEB		551918	736529	2		JoJo's Bizarre Adventure Part 7: Steel Ball Run 2nd-3rd STAGE|JoJo no Kimyou na Bouken: Steel Ball Run - 2nd - 3rd STAGE|STEEL BALL RUN JoJo's Bizarre Adventure 2nd & 3rd STAGE|飙马野郎 JOJO的奇妙冒险 第2、3阶段|SBR
 639943	異世界魔王と召喚少女の奴隷魔術ULT	异世界魔王与召唤少女的奴隶魔术ULT			TV		303864				異世界魔王と召喚少女の奴隷魔術 第3期|异世界魔王与召唤少女的奴隶魔术 第三季
 639981	Máxica Neves no Nadal										Magical Snow at Christmas
 640008	앨리				剧场版						Ally
@@ -28834,13 +28834,13 @@
 640604	蹂躙王国		2026-07-03	2	OVA	1					
 640608	Eu e Meu Avô Nihonjin	我的爷爷是个日本人	2025-09-04	1	剧场版						My Grandfather Is a Nihonjin
 640610	Tres Acordes: Sobre sueños y taquiones		2025-12-08	1	剧场版						
-640673	名探偵コナン ふたりの名探偵	名侦探柯南 两个名侦探	2027-04-16	1	剧场版		581920				名探偵コナン M30|名侦探柯南 M30
+640673	名探偵コナン ふたりの名探偵	名侦探柯南：两位名侦探	2027-04-16	1	剧场版		581920				名探偵コナン M30|名侦探柯南 M30|Detective Conan: The Two Great Detectives
 640682	《崩坏：星穹铁道》原创动画										
 640702	For the Destiny		2025-06-07		短片						
 640711	Family Guy (Season 24)	恶搞之家 第二十四季	2026-02-15	15	TV		549976				Family Guy Season 24
 640715	テレポート				短片						Teleport
-640765	カードファイト!! ヴァンガード Divinez 運命星戦編	卡片战斗先导者 Divinez 命运星战篇	2026-11-07	3	TV		591584	640766			
-640766	カードファイト!! ヴァンガード 完全新作	卡片战斗先导者 完全新作			TV		640765				
+640765	カードファイト!! ヴァンガード Divinez 運命星戦編	卡片战斗先导者 Divinez 命运星战篇	2026-11-07	3	TV		591584	640766	13		
+640766	カードファイト!! ヴァンガード ベールリフト		2027-01-09	12	TV		640765				
 640915	The Octonauts Season2	海底小纵队 第二季	2012-11-19	22	TV		507559	640916			
 640916	The Octonauts Season3	海底小纵队 第3季		20	TV		640915	640917			
 640917	The Octonauts Season4	海底小纵队 第四季	2015-09-23	26	TV		640916	640920			
@@ -28947,7 +28947,7 @@
 643073	Due spicci	小钱大事	2026-05-27	8	WEB						My 2 Cents
 643086	机变苍穹 觉醒	机变苍穹 觉醒	2026-04-24	26			229566				机变英盟 第三季
 643318	Tulip				短片						Tulipe
-643349	アラフォー賢者の異世界生活日記	贤者大叔的异世界生活日记			TV						
+643349	アラフォー賢者の異世界生活日記	贤者大叔的异世界生活日记	2027-01-04	12	TV						
 643366	‘E’				短片						
 643376	航空救国										
 643378	抵抗				短片						
@@ -29590,7 +29590,7 @@
 649150	Harjutusi iseseisvaks eluks	独立生活练习			短片						Некоторые упражнения для самостоятельной жизни|Some Exercises in Preparation of an Independent Life
 649508	海が走るエンドロール	迎海踏浪般的终幕		1	剧场版						
 649534	Must lagi	黑色天花板	2007-05-05		剧场版						Black Ceiling
-649545	沧元图 番外 杀星·映山红										
+649545	沧元图 番外 杀星·映山红				WEB						
 649548	茅山学宫	茅山学宫	2026-05-15	18	WEB						
 649694	Silmadeta Jahimees. Handi Lugu	无眼猎人：汉特人的故事	2016-11-23		短片						The Eyeless Hunter. A Khanty Story
 649701	Lendurid koduteel	归途飞行员	2014-06-09		短片						Pilots on the Way Home
@@ -29641,7 +29641,7 @@
 651835	MY JEOPARDY										
 651837	Bonsai Security (Dollyanna's Dream)										
 651846	Scooby-Doo! Camp Scare		2010-09-14								
-651872	パンの赤ちゃん		2026-07-04	22	TV		522511				
+651872	パンの赤ちゃん		2026-07-04	23	TV		522511				
 651922	Lego Star Wars: The Yoda Chronicles	乐高星球大战之尤达传记		6	WEB						
 652140	Scooby-Doo! And Kiss: Rock and Roll Mystery		2015-07-21		剧场版						
 652146	DC Super Hero Girls: Legends of Atlantis		2018-07-22		剧场版						
@@ -30024,7 +30024,7 @@
 659147	Tangles	缠结：关于阿尔茨海默病、母亲和我的故事	2026-05-14	1	剧场版						탱글스|Tangles: A Story About Alzheimer's, My Mother and Me
 659149	The Sunrise File			1	剧场版						Le Dossier de l'aube|Les dossiers de l’aube|더 선라이즈 파일
 659153	沧海琴声		2026-09-17	1	剧场版						The Violinist|La Violinista|滄海琴聲
-659181	La Vie de château : Mon enfance à Versailles	我住在凡尔赛的日子	2025-08-30	1	剧场版						Mi vida en Versalles|我的凡爾賽日記|My Life in Versailles – The Movie
+659181	La Vie de château : Mon enfance à Versailles	我住在凡尔赛的日子	2025-08-30	1	剧场版						城堡生活：我住在凡尔赛的日子|Mi vida en Versalles|我的凡爾賽日記|My Life in Versailles – The Movie
 659182	Lydia et le vaisseau des tempêtes	迷雾之海的莉迪亚	2026-02-01	1	剧场版						Lydia and the Mist Rider
 659183	Jumbo	珍宝	2025-03-31	1	剧场版						점보|Um Coração Gigante|Джамбо и маленькое привидение|夢想巨無霸|泡泡骑士珍宝|巨无霸
 659184	Mary Anning, chasseuse de fossiles	玛丽·安宁：化石猎人	2025-06-09	1	剧场版						Mary Anning i la platja dels dinosaures|Mary Anning, Fossilienjägerin|Mary Anning
@@ -30227,7 +30227,7 @@
 663444	King of the Hill Season 15	一家之主 第15季	2026-07-20		WEB		561715				
 663447	Steps	童话继姐妹	2026-11-20	1	WEB						
 663488	Tom and Jerry Time	猫和老鼠：开心课堂	2025-06-07	2	WEB						
-663525	すだちの魔王城	离巢的魔王城			TV						啟程的魔王城
+663525	すだちの魔王城	离巢的魔王城	2027-01-04	12	TV						啟程的魔王城
 663533	鍋に弾丸を受けながら	用锅子挡子弹的同时			TV						
 663571	我不可能和纸片人谈恋爱	我不可能和纸片人谈恋爱		30	WEB						
 663613	烏		2026-06-25	1	短片						Karasu Short Anime
@@ -30345,7 +30345,7 @@
 665360	Looney Looney Looney Bugs Bunny Movie	兔八哥斗士大电影	1981-11-20	1	剧场版						The Looney Looney Looney Bugs Bunny Movie|Friz Freleng's Looney Looney Looney Bugs Bunny Movie|超级无敌疯狂兔八哥
 665390	氷の城壁 第2期	冰之城墙 第二季	2026-10-01	13	TV		535669		15		Koori no Jouheki 2nd Season|The Ramparts of Ice Season 2
 665413	アイカツスターズ! ～星々のProgress～	偶像活动Stars! ～星之Progress～	2027-01-22	1	剧场版		207491				
-665415	ムルシエラゴ	蝙蝠杀手			TV						MURCIÉLAGO-ムルシエラゴ-
+665415	ムルシエラゴ	蝙蝠杀手	2027-01-09	12	TV						MURCIÉLAGO-ムルシエラゴ-
 665424	ALIEN STAGE The Animation										
 665588	魔物使いの娘				TV						
 665615	ミルキー☆バイウェイ スプリングスペシャル "恐怖のチェロビン・パーティー"										
@@ -30380,7 +30380,7 @@
 667063	The Screwy Truant	精怪松鼠翘课记	1945-01-13	1			667060	667066			神精松鼠翘课记|鲁易松鼠跷课记
 667066	Lonesome Lenny	孤独的莱尼	1946-03-09	1			667063				孤独的伦尼
 667174	Csongor és Tünde	王子与仙女			剧场版						
-667196	The Counterfeit Cat	假冒的猫	1949-12-24	1							
+667196	The Counterfeit Cat	假冒的猫	1949-12-24	1				617036			
 667197	Plastered in Paris		1966-04-05	1							
 667205	Talking Tom & Friends Season 4	会说话的汤姆猫家族 第四季	2019-05-16	26	WEB		665999	667206			Talking Tom and Friends
 667206	Talking Tom & Friends Season 5	会说话的汤姆猫家族 第五季	2020-05-08	26	WEB		667205				Talking Tom and Friends
@@ -30408,7 +30408,7 @@
 668349	The Haunting of Hotel Transylvania	精灵旅社大闹鬼	2027-10-08	1	剧场版		365782				精灵旅社5|Hotel Transylvania 5
 668358	悪夢の淵から										
 668359	電脳椅子探偵シャルロット										
-668372	虎鶫 -TSUGUMI PROJECT-				TV						
+668372	虎鶫 -TSUGUMI PROJECT-	虎鸫	2027-01-07	12	TV						
 668407	つかめ！理科ダマン		2026-07-16	12	WEB						
 668452	离别之鸢				短片						Elegy for the Past
 668525	せんすい艦に恋をしたクジラの話	爱上潜水艇的鲸鱼	1989-11-23		剧场版						潜水艇和鲸鱼的恋爱物语
@@ -30439,7 +30439,7 @@
 671185	我的祖国		2021-02-11	1	短片						
 671186	时光盲盒	时光盲盒	2021-02-11	1	短片						
 671486	22 Rooms	22间房									
-672301	ゆらゆらQ				TV						
+672301	ゆらゆらQ	狐狸女孩Q	2027-04-04		TV						
 672995	白色闪电 第二季			12	WEB		346429				
 673396	うかれバイオリン	魔法小提琴			剧场版						
 673397	ねずみのよめいり	老鼠娶亲	1965-01-18		剧场版						老鼠嫁女|老鼠娶新娘
@@ -30455,7 +30455,7 @@
 676026	缔灵爱水心缠	缔灵爱水心缠	2026-08-07	20	WEB		542325				缔灵爱之默水玲珑2
 676385	男友半糖半盐	男友半糖半盐		46	动态漫画						
 677099	楠木さんは高校デビューに失敗している	楠木同学高中出道失败了			TV						
-677162	真の聖女である私は追放されました。だからこの国はもう終わりです	我这个真正的圣女遭到放逐。所以这个国家要完蛋了			TV						
+677162	真の聖女である私は追放されました。だからこの国はもう終わりです	我这个真正的圣女遭到放逐。所以这个国家要完蛋了	2027-01-10	12	TV						
 677269	鏡花緣	镜花缘									
 677270	Underverse	地域之诗			WEB						
 677356	少年奇遇	少年奇遇									
@@ -30484,7 +30484,7 @@
 682123	ヒトリ妻	孤独人妻	2026-10-30	2	OVA	1					
 682233	蜗的异世界冒险										
 682276	南极特使		2001-05-07	13	TV						
-682708	千恋万花	千恋＊万花			TV						
+682708	千恋＊万花	千恋＊万花			TV						
 683341	浪浪山小妖怪：幻境奇旅	浪浪山小妖怪：幻境奇旅	2025-09-20	1	剧场版						浪浪山小妖怪：妖你同行XR|NOBODY：JOURNEY WITH YOU|浪浪山小妖怪：妖你同行
 683906	DOLO命运胶囊 动态漫	DOLO命运胶囊 动态漫		20	动态漫画						
 683914	SOS！恋爱出了幺蛾子·动态漫	SOS！恋爱出了幺蛾子·动态漫		30	动态漫画						
@@ -30515,7 +30515,7 @@
 687646	追放された商人は金の力で世界を救う				TV						
 687660	ROSE. ‒ Vocal : ロス MUSIC VIDEO【Zenless Zone Zero】		2026-07-25		MV						
 688201	猫咪小贝		1999-09-11		剧场版						小贝流浪记电影版
-688204	ゆうさんち！from 遊ハち	欢迎光临游之家！from Yu-hachi	2026-10-05	17	TV						
+688204	ゆうさんち！from 遊ハち	欢迎光临游之家！from Yu-hachi	2026-10-05	19	TV						
 688209	东西南北				短片						
 688423	劇場版 しまじろうの大冒険 昆虫の国のおともだち			1	剧场版						
 688424	劇場版 しまじろうと海賊船				剧场版						
@@ -30586,7 +30586,7 @@
 692057	図形の発見 数学をきずいた人々	图形的发现 奠定数学的人们			剧场版						
 692058	たのしい文明史 鉄ものがたり	快乐文明史 铁的故事	1962-04-22		剧场版						
 692059	おこりじぞう	愤怒的地藏	1983-06-15		剧场版						
-692060	にごくのそうべえ	地狱的宗兵卫			剧场版						
+692060	じごくのそうべえ	地狱的惣兵卫			剧场版						地狱的宗兵卫
 692061	海底国の交通安全	海底国的交通安全			剧场版						
 692062	稲むらの火	稻村之火			剧场版						
 692063	合格！サラダ学園	合格！沙拉学园			剧场版						
@@ -30601,7 +30601,7 @@
 693008	お猿三吉・闘う潜水艦	猴子三吉：战斗潜艇	1943-07-01		剧场版						
 693032	Возвращение	回归		1							The Return|Vozvrashchenie
 693140	プラス50000年	进化5万年			剧场版						
-694505	赤ずきん、旅の途中で死体と出会う。	小红帽，在旅途中遇见尸体			TV						小红帽、在旅途中偶遇尸体。|小红帽在旅行中遇见了……
+694505	赤ずきん、旅の途中で死体と出会う。	小红帽，在旅途中遇见尸体	2027-01-11	12	TV						小红帽、在旅途中偶遇尸体。|小红帽在旅行中遇见了……
 694622	ねずみくんのチョッキ 第2期		2026-10-03	12	TV		582598		14		
 694753	耕田				短片						
 695193	20th CENTURY BOYS	20世纪少年	2023-11-12		短片						
@@ -30659,7 +30659,7 @@
 696485	Blake et Mortimer	布上尉与莫教授历险记	1997-04-19	13	TV						
 696644	KAエスマ文庫『草原の輝き』アニメーションCM	KA Esuma文库《草原的光辉》动画CM	2026-08-20	1	CM						
 696670	魔法童女よつぎ☆ピース	魔法童女余接☆Peace	2026-08-20	12	WEB						Puella Magi Yotsugi Peace
-696756	Bass X Machina	法警巴斯：西部鋼魂	2026-11-03	6	WEB						Bass ex Machina
+696756	Bass X Machina	法警巴斯：西部钢魂	2026-11-03	6	WEB						法警巴斯：西部鋼魂|巴斯X机甲|Bass ex Machina
 696806	Mulu		2026-01-01	1	短片						
 696817	Violet and Marlowe Rob a Bank		2026-06-11	1							
 696826	Ever Behind the Sunset		2026-04-01	1	短片						
@@ -30671,7 +30671,7 @@
 696880	Re,bloom*【Original Anime MV】		2026-08-08		MV						
 696884	Digimon: The Movie	数码宝贝美版大电影	2000-10-06	1	剧场版						数码宝贝：剧场版
 696900	Fate/strange Fake 新シリーズ				TV		443831				
-696921	ザ・レンチキュラーズ /b	THE LENTICULARS /b	2026-08-22	4	WEB						
+696921	ザ・レンチキュラーズ /b	THE LENTICULARS /b	2026-08-22	5	WEB						
 696996	【アニコミ】魔寄せ宮女、孤高の祓魔師に拾われました		2023-11-10	35	动态漫画						
 696998	【アニコミ】魔寄せ宮女、孤高の祓魔師に拾われました－外伝－		2024-12-27	1	动态漫画						
 697022	漫画『ダンジョン飯』アニメーションCM	漫画《迷宫饭》动画CM	2019-09-05	1	CM						
@@ -30691,9 +30691,9 @@
 697460	사랑의 하츄핑: 고래보석의 전설	奇妙萌可大电影之鲸鱼宝石传说	2026-08-05	1	剧场版		501538				
 697475	4th Project（仮）										
 697573	Stranger Things: Tales From '85 Season 2	怪奇物语：来自85年的故事 第二季	2026-09-17	10			564361				
-697598	堕ちるパート妻 年下男との情事に溺れた果てに…		2026-11-27	2	OVA	1					
+697598	堕ちるパート妻 年下男との情事に溺れた果てに…	堕落的兼职妻子沉溺于和比自己小的男人的情事…	2026-11-27	2	OVA	1					
 697602	ペロペロ★スパ〜クルズ			12	TV						
-697655	桜春女学院の男優		2026-09-25	2		1					
+697655	桜春女学院の男優	樱春女学院的男优	2026-09-25	2		1					Oushun Jogakuen no Danyuu
 697676	Cios										
 697755	餓狼伝説 CotW｜ヴォルフガング・クラウザー｜ロングアニメーショントレーラー	《饿狼传说：群狼之城》沃尔夫冈·克劳萨 长版动画宣传片	2026-04-24								
 697923	餓狼伝説 CotW｜リック・ストラウド & ダック・キング｜ロングアニメーショントレーラー	饿狼传说：群狼之城｜达克·金 动画宣传片	2026-08-27								FATAL FURY: CotW｜RICK STROWD & DUCK KING｜Animated Trailer
@@ -30720,7 +30720,7 @@
 698501	名探偵コナン 防犯ガイド	名侦探柯南 安全指南		1	OVA						
 698541	新メイプルタウン物語 パームタウン編 こんにちは!新しい町	新枫叶镇物语 棕榈镇篇 你好！新城镇	1987-03-14		剧场版						新メイプルタウン物語 パームタウン編
 698542	バキ外伝 烈海王は異世界転生しても一向にかまわんッッ	刃牙外传 烈海王对于转生异世界一向是无所谓的									
-698620	真面目なキミにハマるカラダ THE ANIMATION		2026-11-27	1	OVA	1					
+698620	真面目なキミにハマるカラダ THE ANIMATION	个性认真的你与令人沉溺的身体	2026-11-27	1	OVA	1					
 698626	8月31日のロングサマー	8月31日的长夏									
 698630	ポケモン：ワイルドカード	宝可梦：狂野卡牌			剧场版						Pokémon: Wild Card
 698759	LEGO Marvel Avengers battle in New York		2024-03-18	1	WEB						
@@ -30751,7 +30751,7 @@
 699060	日本三國 続編	日本三国 续篇			TV		623851				
 699064	アオハル・ワンスモア	再一次的青春			动态漫画						
 699227	Inception: The Cobol Job		2010-12-07	1	动态漫画						
-699329	カラダにイイ男				TV						He Does a Body Good
+699329	カラダにイイ男		2027-01-03	8	TV						He Does a Body Good
 699457	Transformers: Cyberverse Season 4	变形金刚：赛博志4	2021-11-06	2	TV						
 699479	あたしンちNEXT 新エピソード	我们这一家NEXT 新系列	2027-01-01	6	WEB		474905				
 699482	愛♡スクリ～ム！		2025-05-29	1	MV						Ai♡Scream！
@@ -30777,7 +30777,7 @@
 700063	【Music video】SAYONARA HUMAN feat. 初音ミク		2016-11-22	1	MV						
 700092	메탈카드봇 S	炫卡斗士 S	2024-08-26	26	TV		522253	709647			Metal CardBot S
 700101	PANCHSHEELA				TV						
-700127	ちょこっとヤバシティ		2026-10-01	1	WEB						
+700127	ちょこっとヤバシティ		2026-10-01	3	WEB						
 700237	ふたなり神社は乙女おチ○ポ相談所		2026-12-04	3	OVA	1					
 700276	アニコミ「青春のやり直しは異世界で」		2027-01-03	12	动态漫画						
 700359	短編プチロマンス『公園へ行こう act.8』 ～チョイスしたドキドキ仕様スク水が裏目に出た少女の末路 ～		2026-03-21	1		1					
@@ -30797,7 +30797,7 @@
 700666	BIG TOAST										
 700676	完美世界 第七季		2026-09-18	52	WEB		577198		287		
 700677	『マブラヴ ガールズガーデン』アニメPV		2025-07-15	1							
-700678	Haunted Hotel Season 2	闹鬼酒店 第二季	2026-10-09	8	WEB		562654				酒店有鬼 第二季
+700678	Haunted Hotel Season 2	闹鬼酒店 第二季	2026-10-09	8	WEB		562654	736014			酒店有鬼 第二季
 700683	小学館絵本アニメ劇場	小学馆绘本动画剧场	2026-09-15	20	WEB						
 700703	Swmming In Nebraska										
 700965	Diablo	暗黑破坏神									
@@ -30825,13 +30825,13 @@
 701629	The Christmas Brigade		1997-10-07	1	OVA		701513				
 701676	Elpidio Valdés contra la policía de Nueva York	埃尔皮迪奥·巴尔德斯大战纽约警察		1	短片						Elpidio Valdés against NY Police
 701679	Elpidio Valdés y el fusil	埃尔皮迪奥·巴尔德斯与步枪		1	短片						Elpidio Valdés and the rifle
-701779	マゼンチュ		2026-10-07	8	TV						
+701779	マゼンチュ		2026-10-07	9	TV						
 701782	Welsh & Shedar	苍蓝传承 威尔什&榭达	2026-10-02	12	TV						蒼き伝承 ウェルシュ＆シェダー|Aoki Denshou Welsh & Shedar
 701828	快穿系统：偏执BOSS不好惹	快穿系统：偏执BOSS不好惹		196	动态漫画						
 701860	Thomas & Friends: Railway Stories		2026-09-17								
 702060	Sakuraful March	Sakuraful March	2026-09-15								
 702075	Vei Returns		2026-09-08								
-702077	シンカリオン トレッズ										
+702077	シンカリオン トレッズ		2026-12-11	6	WEB						
 702085	神さま学校の落ちこぼれ	神明学校的差等生			TV						
 702101	クライムライト／CRYMELIGHT - オープニングムービー	「恸哭幽光」开场动画	2026-09-17								
 702122	お隣の贄	邻家祭品	2026-11-27	2	OVA	1					邻家的牺牲品
@@ -31216,7 +31216,7 @@
 717599	ドラゴンボールZ 神と神 スペシャル・エディション	龙珠Z 神与神 特别版	2014-03-22	1	TV						ドラゴンボールZ 神と神 特別版
 717600	お月さんももいろ	粉红色的月亮	1986-09-28		剧场版						お月さん桃色
 717601	日本のおばけ話	日本鬼故事	1988-08-28	4	OVA						
-717602	日本のおとぎばなし	日本童话		29	OVA						日本の御伽話|日本のおとぎ話|よいこのアニメ館|よいこのアニメ広場　日本むかし話シリーズ
+717602	日本のおとぎばなし	日本童话动画全集		29	OVA						日本のおとぎ話|日本のおとぎばなしアニメ全集|よいこのアニメ館|よいこのアニメ広場 日本むかし話シリーズ
 717627	遊☆戯☆王デュエルモンスターズ 光のピラミッド 日本特別編集版	游戏王剧场版 光之金字塔 日本特別编集版	2005-03-16	1	OVA						
 717907	プロジェクトセカイ カラフルステージ！ feat. 初音ミク 6周年アニバーサリーソング『エメラルド』2DMV	世界计划 缤纷舞台！ feat. 初音未来 6周年纪念曲『Emerald』2DMV	2026-10-31	1	MV						
 717930	ロメリア戦記 第IIクール	罗梅莉亚战记 第2部分		12	TV		511936		13		
@@ -31231,9 +31231,9 @@
 718448	Disney Off the Page Adventures		2024-10-04	3	短片						
 718509	推しに甘噛み				TV						
 718549	おしりたんてい 新作						654678				
-718694	スピリットサークル	魂环		18	TV						
+718694	スピリットサークル	魂环	2026-12-27	18	TV						
 718875	33歳独身女騎士隊長。	33岁单身女骑士队长。			TV						
-718899	はぐれアイドル地獄変	迷途偶像地狱变			TV						
+718899	はぐれアイドル地獄変	迷途偶像地狱变	2027-01-03	8	TV						
 718904	『ニンジャスクーラー』パイロットフィルム	「Ninja Skooler」样片	2026-11-05	1	短片						Ninja Skooler Pilot Film
 718931	恋をしたのは		2017-05-17	1	MV						
 718932	speed of youth		2017-05-17	1	MV						
@@ -31259,7 +31259,7 @@
 719417	暴走撸啊撸 第三季			7	WEB		719416				
 719521	俺の死亡フラグが留まるところを知らない										
 719834	七つ屋 志のぶの宝石匣	当铺千金的珠宝盒			TV						当铺 志野部的宝石匣
-720033	異世界道楽に飽きたら				TV						
+720033	異世界道楽に飽きたら		2027-01-07	12	动态漫画						
 720123	えぶりでい高校		2026-11-13	5	WEB						
 720127	Daffy Dilly		1948-10-30	1							
 720129	The Prize Pest	获奖冤家	1951-12-22	1							
@@ -31458,8 +31458,8 @@
 735167	RoboGobo Season 2		2026-02-16	25	TV		735165				
 735169	Dragon Striker Season 2				TV		659440				
 735220	青果校园	青果校园	2008-08-20	26	TV						
-735239	Le Mal-aimé	不被爱的	2025-12-06	1	CM						Unloved
-735269	フルメタル・パニック！ The Second Raid ActⅢ,Scene00	全金属狂潮 The Second Raid ActⅢ,Scene00	2005-06-24		OVA						
+735239	Le Mal-aimé	不被爱的	2025-12-06	2	CM						Unloved
+735269	フルメタル・パニック! The Second Raid ActIII,Scene00	全金属狂潮 The Second Raid ActⅢ,Scene00	2005-06-24	1	OVA						フルメタル パニック！The Second Raid 前夜祭「Scene00」|フルメタル・パニック！ The Second Raid Act3.Scene00
 735338	ああ／良い				短片						
 735340	月夜＆オパール				短片						
 735342	YA-NE-SEN a Go Go				短片						
@@ -31482,3 +31482,129 @@
 735856	Kdo je nejmocnější										
 735857	O kohoutkovi a slepičce		1953-09-30								
 735858	O makovém koláči		1953-11-05								
+736010	The Reluctant Dragon	不情愿的龙	1941-06-20								
+736014	Haunted Hotel Season 3	闹鬼酒店 第三季			WEB		700678				
+736135	Long Story Short Season 2	长话短说 第二季			WEB		535633				
+736138	来る日もねこめ~わく				TV						
+736145	Living the Dream		2026-12-18	8	WEB						
+736224	Bad Dinosaurs		2024-03-28	8	WEB						
+736228	The Casagrandes Movie		2024-03-22	1	WEB		736237				
+736234	The Casagrandes		2019-10-14	20	TV			736236			
+736236	The Casagrandes Season 2		2020-10-09	20	TV		736234	736237			
+736237	The Casagrandes Season 3		2021-09-17	20	TV		736236	736228			
+736243	The Loud House Season 8	喧闹一家亲 第八季	2024-06-10	13	TV		465905	736247			
+736245	La Vie de Château	城堡生活	2024-12-07	6	TV						My Life in Versailles|我住在凡尔赛的日子
+736246	高度に発達した医学は魔法と区別がつかない	先进医疗和魔法没两样			TV						
+736247	The Loud House Season 9	喧闹一家亲 第九季	2025-08-01	20	TV		736243	736249			
+736249	The Loud House Season 10	喧闹一家亲 第十季	2026-05-01	9	TV		736247	736253			
+736253	The Loud House Season 11	喧闹一家亲 第十一季			TV		736249				
+736257	The Loud House Movie		2021-08-20	1	WEB						
+736259	No Time to Spy: A Loud House Movie		2024-06-21	1	TV						
+736260	A Loud House Christmas Movie: Naughty or Nice		2025-11-21	1	TV						
+736272	Cellbound	牢房	1955-11-25	1	剧场版		470441	736282			牢中注定
+736274	The Loud House & Casagrandes Hangin' at Home Special		2020-05-23	1	TV						
+736276	Garden Gopher	花园地鼠	1950-09-30	1	剧场版		617036	280558			
+736282	Cat's Meow		1957-01-26	1	剧场版		736272				
+736283	Cocomelon Lane		2023-11-17	9	WEB			736285			
+736285	Cocomelon Lane Season 2		2024-04-22	5	WEB		736283	736287			
+736287	Cocomelon Lane Season 3		2024-08-19	1	WEB		736285	736288			
+736288	Cocomelon Lane Season 4		2025-03-17	3	WEB		736287	736289			
+736289	Cocomelon Lane Season 5		2025-08-18	4	WEB		736288	736290			
+736290	Cocomelon Lane Season 6		2025-12-01	2	WEB		736289	736291			
+736291	Cocomelon Lane Season 7		2026-04-20	4	WEB		736290				
+736294	The Creature Cases Chapter 2		2022-11-30	1	WEB		387838	736296			
+736296	The Creature Cases Chapter 3		2023-05-22	7	WEB		736294	736297			
+736297	The Creature Cases Chapter 4		2024-11-25	10	WEB		736296	736298			
+736298	The Creature Cases Chapter 5		2025-06-09	9	WEB		736297	736299			
+736299	The Creature Cases Chapter 6		2025-12-15	10	WEB		736298	736300			
+736300	The Creature Cases Chapter 7		2026-02-09	10	WEB		736299				
+736304	Gabby's Dollhouse Season 2		2021-08-10	8	WEB		484835	736305			
+736305	Gabby's Dollhouse Season 3		2021-10-19	7	WEB		736304	736307			
+736306	エスパー魔美	超能力魔美		24	TV						
+736307	Gabby's Dollhouse Season 4		2022-02-01	8	WEB		736305	736308			
+736308	Gabby's Dollhouse Season 5		2022-07-25	6	WEB		736307	736309			
+736309	Gabby's Dollhouse Season 6		2022-11-01	6	WEB		736308	736310			
+736310	Gabby's Dollhouse Season 7		2023-03-20	6	WEB		736309	736311			
+736311	Gabby's Dollhouse Season 8		2023-08-07	7	WEB		736310	736312			
+736312	Gabby's Dollhouse Season 9		2024-03-25	6	WEB		736311	736313			
+736313	Gabby's Dollhouse Season 10		2024-08-05	6	WEB		736312	736314			
+736314	Gabby's Dollhouse Season 11		2025-02-17	6	WEB		736313	736315			
+736315	Gabby's Dollhouse Season 12		2025-11-17	5	WEB		736314	736316			
+736316	Gabby's Dollhouse Season 13		2026-03-02	5	WEB		736315	736317			
+736317	Gabby's Dollhouse Season 14		2026-09-14	4	WEB		736316				
+736327	Trash Truck		2020-11-10	12	WEB			736329			
+736329	Trash Truck Season 2		2021-05-04	16	WEB		736327	736331			
+736330	A Trash Truck Christmas		2020-12-11	1	WEB						
+736331	Trash Truck Season 3				WEB		736329				
+736333	Farzar	法札星世界	2022-07-15	10	WEB						
+736335	Strip Law	赌城之道	2026-02-10	10	WEB						
+736337	City of Ghosts	亡灵之城	2021-03-05	6	WEB						
+736338	Ridley Jones		2021-07-13	6	WEB			736339			
+736339	Ridley Jones Season 2		2021-11-02	5	WEB		736338	736340			
+736340	Ridley Jones Season 3		2022-02-15	4	WEB		736339	736341			
+736341	Ridley Jones Season 4		2022-08-22	5	WEB		736340	736342			
+736342	Ridley Jones Season 5		2023-03-06	15	WEB		736341				
+736344	We the People	我们是人民	2021-07-04	10	WEB						
+736353	I ♥ Arlo	我爱阿洛	2021-08-27	19	WEB		337698				I Heart Arlo|I [Heart] Arlo
+736356	A Tale Dark & Grimm		2021-10-08	10	WEB						
+736397	宇宙戦艦ヤマト 完結編ゼロ 無限航路				剧场版		473417				
+736399	るろうに剣心 -明治剣客浪漫譚- 追憶編 特別版	浪客剑心 追忆篇 特別版	1999-12-18	1	OVA						るろうに剣心ー明治剣客浪漫譚ー　追憶編　ディレクターズカット
+736400	るろうに剣心 -明治剣客浪漫譚- 星霜編 特別版	浪客剑心 星霜篇 特別版	2002-10-09	1	OVA						
+736405	るろうに剣心 -明治剣客浪漫譚- 新京都編 特別版	浪客剑心 新京都篇 特別版	2014-07-23	1	OVA						るろうに剣心 新京都編 特別版
+736475	闘神転生記	斗神转生记			TV						DOOM BREAKER|투신전생기
+736482	The Wacky Adventures of Ronald McDonald		1998-10-09	6	OVA						
+736495	The Adventures of Ronald McDonald: McTreasure Island		1990-02-07	1	OVA						
+736496	Ronald McDonald and the Adventure Machine			1							
+736529	スティール・ボール・ラン ジョジョの奇妙な冒険 4th ｰ 6th STAGE	飙马野郎 JOJO的奇妙冒险 第四ｰ第六赛段	2027-06-25	12	WEB		639938		13		STEEL BALL RUN JoJo's Bizarre Adventure 4th ｰ 6th STAGE
+736548	卒業アルバムの彼女たち				TV						
+736613	Digital Circus: SIDESHOW	数字马戏团：杂耍番外	2026-12-11	7	WEB						神奇数字马戏团：杂耍番外|The Amazing Digital Circus: SIDESHOW
+736752	おねがいアイプリ 第2期				TV		622634				
+736774	Balablok	格格不入		1	剧场版						バラブロック
+736775	Пингвины	企鹅		1	剧场版						あるペンギンの話|ペンギン|Penguins
+736776	世界の伝記シリーズ	世界传记系列		9	OVA						
+736777	Král Lávra	驴耳国王	1951-03-23	1	剧场版						拉夫拉国王|王様の耳はロバの耳|王様の耳はろばの耳|The King Lávra
+736778	Alphabet			1	剧场版						アルファベット
+736779	In a Box			1	剧场版						箱の中
+736780	Citizen Harold			1	剧场版						市民ハロルド
+736781	The Cruise	游轮		1	剧场版						流れ
+736782	A Very Merry Cricket		1973-12-14	1	TV						チェスターのメリークリスマス
+736783	Owl and the Raven: An Eskimo Legend	猫头鹰与乌鸦		1	剧场版						フクロウとカラス|The Owl and the Raven
+736784	Tax Is Not a Four-Letter Word			1	剧场版						税金はこわくない|Tax Is Not a Four Letter Word
+736785	おばけ長屋	妖怪长屋		1	剧场版						落語アニメ おばけ長屋|お化け長屋
+736786	风雪山神庙 (2023)	风雪山神庙 (2023)	2023-11-10	1	短片						【风雪山神庙】无意遇奸计
+736787	Matrioska	俄罗斯套娃		1	剧场版						木彫りの人形マトリオスカ|Matryoshka
+736788	The Owl and the Lemming: An Eskimo Legend	猫头鹰与老鼠		1	剧场版						フクロウとネズミ|The Owl and the Lemming
+736789	Room and Wrath		1956-06-04	1	剧场版						クマとペンギン
+736790	The Mouse and the Lion		1953-05-11	1	剧场版						ハツカネズミとライオン
+736791	The Small One	小个子	1978-12-16	1	剧场版						ロバと少年
+736792	Fodder and Son		1957-11-04	1	剧场版						間抜けなクマさん
+736793	Well Oiled		1947-06-30	1	剧场版						グリース・ガンの決闘
+736794	The Magic Flute	魔笛		1	剧场版						ふしぎな笛
+736795	Granpa	爷爷	1989-12-31	1	TV						グランパ すてきなおじいちゃん
+736796	Die rote Blume	红花		1	剧场版						赤い花
+736797	よいこのたのしいクリスマス	孩子们快乐的圣诞节		1	OVA						
+736798	Cosmic Zoom	宇宙展望		1	剧场版						
+736806	天黑看戏	天黑看戏	2025-01-24	1	短片						
+736881	月読■■■■学園				TV						
+736883	CHOPPER’s シーズン2				TV		617004				
+736974	大拇哥之歌		2020-05-02	1	CM						Song of Thumbs
+737020	タマ&フレンズ 3丁目物語	猫狗宠物街	1988-11-21	12	OVA						汤玛与朋友们|淘气猫 喵喵三丁目|TAMA＆FRIENDS 3丁目物語
+737021	3丁目のタマ おねがい!モモちゃんを捜して!!	猫狗宠物街之小妙妙失踪了	1993-08-14		剧场版						
+737022	タマ&フレンズ 探せ!魔法のプニプニストーン	淘气猫 魔法大冒险	2006-05-06	26	TV		8248				찾아라~! 파워스톤|猫狗宠物街 (第三辑)
+737085	冬の蝉 特別編集版	冬之蝉 特別编集版	2008-03-26	1	OVA						
+737089	彼女と彼女の猫 -Everything Flows- 完全版	她和她的猫 完全版	2016-05-18	1	OVA						
+737193	ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち				TV						
+737228	シャンプー王子		2007-10-01	12	TV						
+737259	摩动核大作战2 朝歌秘境		2026-05-01	50			467672				
+737314	Motel Transylvania	精灵汽车旅馆	2027-04-20		WEB						
+737315	Eddie and the Beanstalk			1							
+737316	Sing: Holiday Dance-Off		2026-12-09	1							
+737317	Steps: Troll Troubles										
+737425	A VALORANT SHORT FILM	无畏契约 短篇电影									
+737462	隻眼・隻腕・隻脚の魔術師 —森の小屋に籠っていたら早2000年。気づけば魔神と呼ばれていた。僕はただ魔術の探求をしたいだけなのに—										
+737504	Hikari Journeys		2026-12-03	3	WEB						
+737663	Rocko's Modern Life: Static Cling		2019-08-09	1	WEB		506552				Rocko's Modern Life: Static Cling: The Rocko Special
+737669	Rocko's Modern Life Pilot	洛可的摩登生活 试播集	1992-10-29	1	TV			506552			
+737710	タマ＆フレンズ～タマとふしぎな石像～	猫狗宠物街 ～小玉与不可思议的石像～	2019-05-10		剧场版						
+737711	猫のダヤン シーズン4	猫咪达洋 第四期	2017-10-14	30	TV		209630	737712			
+737712	ダヤンとジタン	达洋与吉坦	2019-05-10		剧场版		737711				
