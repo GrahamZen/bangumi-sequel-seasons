@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-17T03:05:49Z",
+ "generated": "2026-12-18T01:59:09Z",
  "tags": [
   "3D",
   "BL",
@@ -186,16 +186,16 @@
   "gzip": 87308
  },
  "recent": {
-  "path": "rec/recent.a0830e1997.tsv",
+  "path": "rec/recent.98bae5141a.tsv",
   "rows": 280,
-  "sha256": "a0830e1997d4fe07bb24e5e82299cba8e3376828e80bcb9808b32ebf6a90e92f",
-  "bytes": 57783,
-  "gzip": 27510
+  "sha256": "98bae5141ad7da0c11bf161c49f1a3c493389be7cb50e990562b5f95633a2bcf",
+  "bytes": 57789,
+  "gzip": 27478
  },
  "recent_scope": {
   "since": "2026-05-01",
-  "min_collection": 164,
-  "date": "2026-12-17"
+  "min_collection": 163,
+  "date": "2026-12-18"
  },
  "recs": [
   {
