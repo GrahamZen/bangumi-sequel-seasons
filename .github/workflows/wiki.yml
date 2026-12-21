@@ -1,0 +1,53 @@
+# 每天从番組維基 (bgm.wiki) 的排期取前一周到之后四周, 记下第 1、2 集同时播出的作品 (scripts/wiki.py),
+# 整份覆盖 wiki 分支的 premiere.tsv: 那个分支只留一个提交, 不留历史; 番組維基不希望这样用时删掉 wiki 分支即可 (见 README).
+# 令牌只在取排期那一步给, 脚本不打印它. 与 update 工作流互不相干 (各推各的分支).
+name: wiki
+
+on:
+  schedule:
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wiki
+  cancel-in-progress: false
+
+jobs:
+  premiere:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Previous file
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/wiki"
+          if git fetch -q --depth=1 origin wiki 2>/dev/null; then
+            git show FETCH_HEAD:premiere.tsv > "$RUNNER_TEMP/wiki/previous.tsv"
+          fi
+
+      - name: Fetch schedule
+        env:
+          BGMWIKI_TOKEN: ${{ secrets.BGMWIKI_TOKEN }}
+        run: python3 scripts/wiki.py "$RUNNER_TEMP/wiki/previous.tsv" "$RUNNER_TEMP/wiki/premiere.tsv"
+
+      - name: Publish
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/wiki/premiere.tsv"
+          if [ -f "$RUNNER_TEMP/wiki/previous.tsv" ] && cmp -s "$RUNNER_TEMP/wiki/previous.tsv" "$out"; then echo "没有变化"; exit 0; fi
+          blob=$(git hash-object -w "$out")
+          tree=$(printf '100644 blob %s\tpremiere.tsv\n' "$blob" | git mktree)
+          count=$(grep -vc -e '^#' -e '^bgm_id' "$out" || true)
+          commit=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit-tree "$tree" -m "premiere $(date -u +%F): ${count} 部")
+          git push -q -f origin "$commit:refs/heads/wiki"
+          curl -fsS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@wiki/premiere.tsv" > /dev/null || true

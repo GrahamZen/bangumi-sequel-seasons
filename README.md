@@ -88,6 +88,23 @@ https://raw.githubusercontent.com/GrahamZen/bangumi-sequel-seasons/main/bgm-anim
 - **请求量**：主目录约 160 个搜索请求 (按排名每 500 名一段，一个查询最多翻到 1000 条、一页 20 条)，近期分片约 20 个，recs 第一次约 3300 个、之后只补新进来的；请求间隔 0.4 秒，带 UA。文件名带内容摘要，没变的文件客户端不重下。
 - **什么时候重新生成**：工作流每天跑 `scripts/ci.sh rec`：主目录满 7 天整份重出，否则只重出近期分片。部数与上次相差超过 5% 或有请求一直失败就不发布。
 
+## 首周连播表 `premiere.tsv`（`wiki` 分支）
+
+```
+https://cdn.jsdelivr.net/gh/GrahamZen/bangumi-sequel-seasons@wiki/premiere.tsv
+https://raw.githubusercontent.com/GrahamZen/bangumi-sequel-seasons/wiki/premiere.tsv
+```
+
+第 1、2 集同时播出的作品。首周连播两集的番，Bangumi 常把第 2 集记在一周后、之后每集都晚记一周；客户端看到表里有这部、而 Bangumi 仍记第 2 集比第 1 集晚一周时，把第 2 集起的播出提前一周（Bangumi 改对了，这条就不再起作用）。
+
+| 列 | 含义 | 例 |
+|---|---|---|
+| `bgm_id` | Bangumi 条目 id | `636493` |
+| `first_air` | 第 1 集播出的日期（日本时间） | `2027-01-04` |
+
+- 由[番組維基](https://bgm.wiki/)的排期算出（见下文「数据来源与署名」）：工作流 `wiki` 每天取前一周到之后四周的排期（一周一个请求），第 1 集在前一周到之后三周以内的按这次取到的重新判断，其余照上一份留着，第 1 集早于 200 天前的删掉。只记下算出的这一件事，不转存原始排期。
+- 放在单独的 `wiki` 分支、每次整份覆盖：分支上只有一个提交，不留历史。
+
 ## 怎么算的
 
 - **候选季**：从这部出发顺着「前传」关系往前走，最多 6 跳，一个条目挂着好几个前传时先走 TV/WEB 的；走过的前传里，比这部播得早、非 R18、形态是 TV/WEB 且至少 6 集的，就是候选（官方标签没写形态、没写集数的当不知道，算上），按首播日从早到晚排。按播出日期排而不是按前传链的先后：Bangumi 的「前传」是故事时间线上的，后来才做的前传会挂在第一季前面。
@@ -103,8 +120,8 @@ bgm-series-graph.tsv    系列关系图
 bgm-anime.tsv           全部动画的名字表
 rec/                    推荐目录 (scripts/rec.py, 用 bangumi 搜索接口生成)
 runner/                 出表器入口; 工作流把它拷进 izuko-tv 的测试源码里运行
-scripts/                ci.sh 全部步骤 (工作流与本地共用), prepare.py 从导出取出出表器的输入, graph.py 写系列关系图与名字表, rec.py 写推荐目录
-.github/workflows/      update 每日检查与更新
+scripts/                ci.sh 全部步骤 (工作流与本地共用), prepare.py 从导出取出出表器的输入, graph.py 写系列关系图与名字表, rec.py 写推荐目录, wiki.py 写首周连播表
+.github/workflows/      update 每日检查与更新; wiki 每日出首周连播表 (推到 wiki 分支)
 ```
 
 ## 本地验证
@@ -121,3 +138,5 @@ scripts/ci.sh local    # 下载导出 → 取输入 → 系列关系图 → 取 
 ## 数据来源与署名
 
 - 条目与关联数据来自 [Bangumi 番组计划](https://bgm.tv) 的官方数据导出; 推荐目录取自 Bangumi 的公开搜索接口。
+- 首周连播表用到了[番組維基 bgm.wiki](https://bgm.wiki/) 的排期接口：工作流每天读取接下来几周的排期，只记下由此看出的「哪几部第 1、2 集同时播出」，不转存原始排期。感谢番組維基的编辑们。
+  番組維基如果不希望数据被这样使用，请在本仓库开 issue，我会停止读取，并删除 `wiki` 分支（这个分支每次整份覆盖，不留历史）。
