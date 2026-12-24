@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-22T03:43:28Z",
+ "generated": "2026-12-24T03:04:50Z",
  "tags": [
   "3D",
   "BL",
@@ -119,91 +119,91 @@
   "龙傲天"
  ],
  "tag_confidence": 0.15,
- "names_from_graph": "dump-2026-12-08.210335Z.zip",
+ "names_from_graph": "dump-2026-12-22.210341Z.zip",
  "catalog": {
-  "date": "2026-12-16",
-  "rows": 3083,
+  "date": "2026-12-24",
+  "rows": 3093,
   "min_votes": 1000,
-  "classics_before": "2026-06-19",
+  "classics_before": "2026-06-27",
   "classics_depth": 100
  },
  "static": [
   {
-   "path": "rec/static-0.73e625dd8d.tsv",
-   "rows": 1281,
-   "sha256": "73e625dd8d51b8c0a10b236bec0fdf375221338b80f8304199d6bfa378893384",
-   "bytes": 118431,
-   "gzip": 47157
+   "path": "rec/static-0.3dd7e21e8a.tsv",
+   "rows": 1285,
+   "sha256": "3dd7e21e8aa5e5775c2d8940891bab678810ca97c0777f83514d32ba3e2670b7",
+   "bytes": 118736,
+   "gzip": 47255
   },
   {
-   "path": "rec/static-1.1aee80f008.tsv",
+   "path": "rec/static-1.735375130c.tsv",
    "rows": 440,
-   "sha256": "1aee80f008417836fe10d51ed58351ee04725317a8fc957d427f64f10478e28e",
+   "sha256": "735375130c5d8944a40f41a547bc045dc9a849d92c88789d7f13734c9e0cb831",
    "bytes": 43362,
-   "gzip": 17494
+   "gzip": 17493
   },
   {
-   "path": "rec/static-2.500859a1cc.tsv",
-   "rows": 506,
-   "sha256": "500859a1ccf9b3a5db3d9d0feb72431d0496651d151becc475da62c3abd1520f",
-   "bytes": 51178,
-   "gzip": 20422
+   "path": "rec/static-2.9c7ed7fcb3.tsv",
+   "rows": 507,
+   "sha256": "9c7ed7fcb3b0a166c84ced5b75cb2d01b9cd09dedd5dfe1b07801f599df041cd",
+   "bytes": 51339,
+   "gzip": 20489
   },
   {
-   "path": "rec/static-3.a386fc881f.tsv",
-   "rows": 412,
-   "sha256": "a386fc881fc51cbba45526815429a44f080a5af51ff1e52a147fecccc2cb3f8b",
-   "bytes": 42926,
-   "gzip": 17294
+   "path": "rec/static-3.8d6d015e6f.tsv",
+   "rows": 413,
+   "sha256": "8d6d015e6fb06591de5758a1f47736759945785f81525efa719ec43b782a706d",
+   "bytes": 43066,
+   "gzip": 17360
   },
   {
-   "path": "rec/static-4.dd616beb70.tsv",
+   "path": "rec/static-4.c89fc74c8e.tsv",
    "rows": 261,
-   "sha256": "dd616beb704a62cc196e1a5e9b5592562b2448206bf7ab2bad756f0a0d47d6cd",
+   "sha256": "c89fc74c8e4326e440786321eddca3c35fb87bc7aaedc84f1d3e1052563e7491",
    "bytes": 28705,
-   "gzip": 12179
+   "gzip": 12181
   },
   {
-   "path": "rec/static-5.96b78f72f3.tsv",
-   "rows": 160,
-   "sha256": "96b78f72f35b2bcf3b5c90c396764650c1359ca48e0d12bbda568597d40d9227",
-   "bytes": 20175,
-   "gzip": 9239
+   "path": "rec/static-5.81982bf2ce.tsv",
+   "rows": 162,
+   "sha256": "81982bf2cee7b45e6a24fb44561f8b1745161add0a7af26f91056baef4db7148",
+   "bytes": 20335,
+   "gzip": 9289
   },
   {
-   "path": "rec/static-6.6913824e99.tsv",
-   "rows": 23,
-   "sha256": "6913824e99b7a0fcf229f2328d7edbedcaa6f11d121def0d01214332c43702e5",
-   "bytes": 3554,
-   "gzip": 2123
+   "path": "rec/static-6.3b49675bc4.tsv",
+   "rows": 25,
+   "sha256": "3b49675bc48ad58fe623600a9ac70ba6f0b4e584af6887e59e4434f0df99390b",
+   "bytes": 3695,
+   "gzip": 2156
   }
  ],
  "stats": {
-  "path": "rec/stats.a219954e54.tsv",
-  "rows": 3083,
-  "sha256": "a219954e5460e96884d6d3fc806f3c5fa9f9e9e1d3c27d6a0125f8ad630be0de",
-  "bytes": 217355,
-  "gzip": 87308
+  "path": "rec/stats.713e187980.tsv",
+  "rows": 3093,
+  "sha256": "713e187980066917b7182dc5affd017d8a68be47468aed846a265abadc9cc4d5",
+  "bytes": 218047,
+  "gzip": 87451
  },
  "recent": {
-  "path": "rec/recent.d946155fb0.tsv",
+  "path": "rec/recent.f8c252af67.tsv",
   "rows": 280,
-  "sha256": "d946155fb0caf22e032e732434343d12d611c6ec8571dee1ba3808d637126e15",
-  "bytes": 57775,
-  "gzip": 27355
+  "sha256": "f8c252af6700186b9a18ec4520be47d690ffb72269d6c24763abe40947db7d93",
+  "bytes": 57948,
+  "gzip": 27418
  },
  "recent_scope": {
   "since": "2026-05-01",
-  "min_collection": 167,
-  "date": "2026-12-22"
+  "min_collection": 171,
+  "date": "2026-12-24"
  },
  "recs": [
   {
-   "path": "rec/recs-0.7c5594a74a.tsv",
-   "rows": 1281,
-   "sha256": "7c5594a74ab368e8b166360d699b051cb4ff44d5606193a1e4ec0fe71bdca918",
-   "bytes": 50956,
-   "gzip": 21880
+   "path": "rec/recs-0.5831e0872c.tsv",
+   "rows": 1285,
+   "sha256": "5831e0872c74c477290d373ea4263330a617ce6744da29fec3797d906e833ed3",
+   "bytes": 51022,
+   "gzip": 21900
   },
   {
    "path": "rec/recs-1.22a1581d08.tsv",
@@ -213,18 +213,18 @@
    "gzip": 9975
   },
   {
-   "path": "rec/recs-2.204a4cd7c7.tsv",
-   "rows": 509,
-   "sha256": "204a4cd7c78743a7b33587be08a87cfb989d33d308f80b988b86fbc6f58318c7",
-   "bytes": 27192,
-   "gzip": 11214
+   "path": "rec/recs-2.ed8c266c2e.tsv",
+   "rows": 510,
+   "sha256": "ed8c266c2e9d99646328c317234c9ae55a5b40eaf8c6f5db51e7430e27331052",
+   "bytes": 27200,
+   "gzip": 11218
   },
   {
-   "path": "rec/recs-3.3ae27717e7.tsv",
-   "rows": 415,
-   "sha256": "3ae27717e7f62a109cdac0483389446f65807767eb81bd5d4944f9c5de4b43ee",
-   "bytes": 17625,
-   "gzip": 7292
+   "path": "rec/recs-3.7572785538.tsv",
+   "rows": 418,
+   "sha256": "7572785538ac839eb51bc328739786a5d698be3a8896f4a4806d31677ea288ae",
+   "bytes": 17709,
+   "gzip": 7323
   },
   {
    "path": "rec/recs-4.008702206a.tsv",
@@ -234,25 +234,25 @@
    "gzip": 1105
   },
   {
-   "path": "rec/recs-5.bf014044d7.tsv",
-   "rows": 254,
-   "sha256": "bf014044d75165c8fb29f84ee6fe745588fd893167900d963a1a08ebe8f29048",
-   "bytes": 2122,
-   "gzip": 898
+   "path": "rec/recs-5.845e8dafb6.tsv",
+   "rows": 253,
+   "sha256": "845e8dafb6d744bdbe51e5e9f35b7110f8ef15e73364ccc58c2f655f9169c393",
+   "bytes": 2114,
+   "gzip": 893
   },
   {
-   "path": "rec/recs-6.0b022dd5d9.tsv",
-   "rows": 127,
-   "sha256": "0b022dd5d97059ee7ae9a4db9c4959158dd84cf13cfa37640e7164e433e15862",
-   "bytes": 1106,
-   "gzip": 535
+   "path": "rec/recs-6.e87c793c64.tsv",
+   "rows": 125,
+   "sha256": "e87c793c6499e12dc3c22ab1b41a2d14f703569fa10df5435f569181c5c13910",
+   "bytes": 1090,
+   "gzip": 529
   },
   {
-   "path": "rec/recs-7.4d9a20e173.tsv",
-   "rows": 10,
-   "sha256": "4d9a20e173745ba961f5fdec0dbc67a2bc718f549b4fd2b717155b5002b7a4e8",
-   "bytes": 170,
-   "gzip": 166
+   "path": "rec/recs-7.6d0bb0e8d1.tsv",
+   "rows": 11,
+   "sha256": "6d0bb0e8d1ab568c159780faaf8a6279a7aec6f6af777e605f8524eb487ce8ea",
+   "bytes": 178,
+   "gzip": 171
   }
  ]
 }
